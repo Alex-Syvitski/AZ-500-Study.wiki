@@ -287,8 +287,8 @@ Configure Azure role permissions for management groups, subscriptions, resource 
 •	Conduct Audits: Microsoft Entra Identity Governance provides reports that allow you to conduct audits of access to resources. These reports can be used to demonstrate compliance with regulations or internal policies.
 
 •	Implement Separation of Duties: Separation of duties is the concept of dividing critical tasks among multiple people to prevent fraud or errors. Microsoft Entra Identity Governance allows you to implement separation of duties by defining policies that ensure users do not have conflicting roles.
-Implement Conditional Access policies
 
+### Implement Conditional Access policies
 •	Understand the Need for Conditional Access: Conditional Access allows you to control access to your organization's resources based on conditions such as the user's location, device, or risk level. This helps ensure that only authorized users with trusted devices are able to access sensitive resources.
 
 •	Configure Conditional Access Policies: Azure provides a wide range of conditions and controls that can be used to configure Conditional Access policies. For example, you can require multi-factor authentication for users accessing resources from a new or untrusted device, or block access to resources from certain geographic locations.
