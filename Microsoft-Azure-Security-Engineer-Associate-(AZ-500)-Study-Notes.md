@@ -1,5 +1,5 @@
 # Microsoft Azure Security Engineer Associate (AZ-500) Study Notes
-# The following study notes were developed using 
+The following study notes were developed using Microsoft Exam guide and ChatGPT. For myself I like to have a nice print out of notes to study in the morning / evening. I could not find any good ones so I generated this to help get me ready for my exam.
  
 # Skills measured as of May 2, 2023
 ## Manage identity and access (25–30%)
