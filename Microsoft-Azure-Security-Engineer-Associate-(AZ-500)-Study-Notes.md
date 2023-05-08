@@ -139,8 +139,8 @@
 •	Test Password Protection: Before rolling out password protection to your entire organization, it's important to test it thoroughly. Try creating test accounts with different password policies to make sure they are working properly.
 
 •	Implement Additional Security Measures: Password protection is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication, to further protect your organization's resources.
-Implement single sign-on (SSO)
 
+### Implement single sign-on (SSO)
 •	Enable SSO: To use SSO in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Enterprise applications."
 
 •	Configure Enterprise Applications: Once you have enabled SSO, you can configure the settings for each enterprise application in your organization. This includes specifying the SSO method and the user sign-in and sign-out URLs.
