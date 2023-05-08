@@ -181,8 +181,9 @@
 •	Monitor Authentication Usage: Regularly monitor authentication usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view authentication logs and manage authentication settings for your users.
 
 •	Implement Additional Security Measures: Modern authentication is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication and password protection policies, to further protect your organization's resources.
-Manage authorization by using Azure AD
-Configure Azure role permissions for management groups, subscriptions, resource groups, and resources
+
+## Manage authorization by using Azure AD
+### Configure Azure role permissions for management groups, subscriptions, resource groups, and resources
 
 •	Understand Azure RBAC: Azure Role-Based Access Control (RBAC) is used to manage access to Azure resources. RBAC allows you to assign roles to users, groups, or applications, which determine their permissions to manage resources.
 
