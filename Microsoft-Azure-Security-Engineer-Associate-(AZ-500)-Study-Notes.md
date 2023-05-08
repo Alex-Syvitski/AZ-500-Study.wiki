@@ -974,322 +974,606 @@ Virtual Network (VNet): AKS clusters are deployed into a VNet, which provides ne
 
 ### Manage life cycle for storage account access keys
 •	Access keys are used to authenticate requests to Azure storage accounts.
+
 •	Storage accounts have two access keys, which are used for redundancy and to allow for key rotation.
+
 •	Azure recommends using Azure Active Directory (Azure AD) for authentication to storage accounts whenever possible.
+
 •	Access keys should be rotated regularly for security purposes.
+
 •	Azure provides the option to regenerate access keys manually or automatically.
+
 •	To regenerate access keys automatically, you can configure a key rotation policy for your storage account. This policy specifies the interval at which keys are regenerated.
+
 •	Azure also provides the option to manage access keys programmatically using the Azure SDK or PowerShell.
+
 •	Best practices for managing access keys include storing them securely, limiting access to them, and monitoring access to them for suspicious activity.
-Select and configure an appropriate method for access to Azure Files
+
+### Select and configure an appropriate method for access to Azure Files
 •	Azure Files is a fully managed file share solution in the cloud.
+
 •	There are several methods for accessing Azure Files, including SMB (Server Message Block), NFS (Network File System), and REST API.
+
 •	SMB is the most commonly used method for accessing Azure Files, and is compatible with Windows and Linux operating systems.
+
 •	NFS is primarily used by Linux operating systems and is supported in preview mode in Azure.
+
 •	REST API can be used for programmatic access to Azure Files, and is supported by a wide range of programming languages and platforms.
+
 •	Access to Azure Files can be configured using shared access signatures (SAS), Azure AD authentication, or network-based access control.
+
 •	SAS provides a secure way to grant limited access to Azure Files, and can be used to restrict access to specific files or folders.
+
 •	Azure AD authentication allows users to access Azure Files using their Azure AD credentials, which can be more secure than using SAS.
+
 •	Network-based access control can be used to restrict access to Azure Files based on IP address ranges or virtual network service endpoints.
+
 •	When selecting a method for access to Azure Files, consider factors such as security, compatibility with your operating system and applications, and ease of configuration and management.
-Select and configure an appropriate method for access to Azure Blob Storage
+
+### Select and configure an appropriate method for access to Azure Blob Storage
 •	Azure Portal: You can use the Azure portal to upload and download files from Azure Blob Storage. You can also use it to manage your blob storage accounts and containers.
+
 •	Azure Storage Explorer: Azure Storage Explorer is a free, standalone application that allows you to easily work with Azure Blob Storage. It is available for Windows, macOS, and Linux.
+
 •	Azure PowerShell: You can use Azure PowerShell to create, manage, and delete Azure Blob Storage containers and blobs. PowerShell scripts can also be used to automate tasks.
+
 •	Azure CLI: Azure CLI is a command-line interface that you can use to manage Azure resources, including Azure Blob Storage. It is available on Windows, macOS, and Linux.
+
 •	REST API: The Azure Blob Storage REST API provides a way to programmatically access Blob Storage. This allows you to create, manage, and delete blobs and containers programmatically from your applications.
+
 •	SDKs: Microsoft provides SDKs for a variety of programming languages, including .NET, Java, Python, and Node.js. These SDKs allow you to interact with Azure Blob Storage programmatically and integrate it into your applications.
-Select and configure an appropriate method for access to Azure Tables
+
+### Select and configure an appropriate method for access to Azure Tables
 •	Azure Storage Explorer: Azure Storage Explorer is a free, standalone app from Microsoft that enables you to work with Azure Storage data on Windows, macOS, and Linux. It provides a graphical user interface to browse, manage, and access Azure Table data.
+
 •	Azure Portal: You can access and manage Azure Tables via the Azure Portal. Navigate to the storage account that contains the table and select the table you want to access.
+
 •	Azure Storage REST API: You can use the Azure Storage REST API to programmatically access Azure Tables. This method requires you to write code to send HTTP requests and receive responses that contain table data.
+
 •	Azure Storage Client Libraries: You can use the Azure Storage Client Libraries to access Azure Tables programmatically. The client libraries provide a set of abstractions that simplify working with Azure Tables, and they support multiple programming languages and platforms, including .NET, Java, Python, and Node.js.
-Select and configure an appropriate method for access to Azure Queues
+
+### Select and configure an appropriate method for access to Azure Queues
+
 Azure Queues allow applications to asynchronously communicate between components by passing messages or files between components. Azure Queues supports two types of authentication to access the queue service:
+
 1.	Shared Key Authorization: This is a simple and commonly used method that requires the storage account name and account key to authenticate the request.
+
 2.	Shared Access Signatures (SAS): SAS provides a more granular control over access to the queue service, allowing you to specify access permissions, start and expiry times for the permission, and the IP address range for the permission.
+
 To access Azure Queues, you can use the following methods:
+
 1.	Azure Portal: You can use the Azure portal to manage your queues and perform operations such as creating a new queue, adding messages to a queue, and monitoring the status of your queues.
+
 2.	Azure Storage SDK: You can use the Azure Storage SDK for .NET, Java, Python, Node.js, Ruby, and other programming languages to access queues programmatically.
+
 3.	REST API: You can use the REST API to access queues programmatically. You can use any programming language that supports HTTP requests to interact with the API.
+
 4.	Azure Storage Explorer: Azure Storage Explorer is a free, cross-platform tool that allows you to access and manage your queues, as well as other Azure storage resources, from a graphical user interface (GUI).
-Select and configure appropriate methods for protecting against data security threats, including soft delete, backups, versioning, and immutable storage
+
+### Select and configure appropriate methods for protecting against data security threats, including soft delete, backups, versioning, and immutable storage
+
 •	Soft delete: Enables recovery of data that was deleted accidentally or maliciously. When soft delete is enabled, deleted objects are retained for a specific period before they are permanently deleted.
+
 •	Backups: Azure Storage provides several backup options to help protect against data loss. These include snapshots, incremental backups, and geo-redundant storage.
+
 •	Versioning: Azure Blob Storage provides versioning support, which allows you to preserve and restore previous versions of blobs. This feature helps protect against accidental or malicious overwrites or deletions.
+
 •	Immutable storage: Azure Blob Storage provides immutable storage, which allows you to store data in a write-once-read-many (WORM) state. This helps protect against accidental or malicious modification or deletion of data.
-Configure Bring your own key (BYOK)
+
+### Configure Bring your own key (BYOK)
 •	Bring your own key (BYOK) is a feature in Azure that allows customers to bring their own encryption keys to encrypt and decrypt their data.
+
 •	BYOK is available for several Azure services, including Azure Storage, Azure Disk Encryption, and Azure Virtual Machines.
+
 •	With BYOK, customers can use their own keys to protect their data in Azure, instead of relying on keys managed by Azure.
+
 •	BYOK requires the use of Azure Key Vault, a cloud-based service for storing and managing cryptographic keys, secrets, and certificates.
+
 •	To configure BYOK, customers first need to create a key vault in their Azure subscription and then generate a key or upload an existing key to the key vault.
+
 •	Once the key is in the key vault, customers can configure their Azure services to use the key for encryption and decryption.
-•	BYOK provides customers with greater control over their data encryption keys, which can help them meet regulatory and compliance requirements. However, it also requires additional management overhead and increases the risk of key loss or compromise.
-Enable double encryption at the Azure Storage infrastructure level
+
+•	BYOK provides customers with greater control over their data encryption keys, which can help them meet regulatory and compliance requirements. 
+However, it also requires additional management overhead and increases the risk of key loss or compromise.
+
+### Enable double encryption at the Azure Storage infrastructure level
 •	Generate or obtain a customer-managed key (CMK) from Azure Key Vault.
+
 •	Configure your storage account to use a CMK as the key for encrypting blob and file data.
+
 •	Configure your storage account to require encryption for all incoming requests.
+
 •	Ensure that all data is encrypted before it is stored in the storage account.
+
 •	Monitor and manage access to the CMK and storage account to ensure proper security.
-Plan and implement security for Azure SQL Database and Azure SQL Managed Instance
-Enable database authentication by using Microsoft Azure AD
+
+## Plan and implement security for Azure SQL Database and Azure SQL Managed Instance
+### Enable database authentication by using Microsoft Azure AD
 •	Azure AD is a cloud-based identity and access management service that allows you to manage user identities and access to resources in the cloud.
+
 •	Azure AD can be used to authenticate users and applications to a variety of Azure services, including Azure SQL Database, Azure Synapse Analytics, and Azure Data Lake Storage Gen2.
+
 •	By using Azure AD authentication, you can simplify user management, reduce the risk of password-based attacks, and enable single sign-on across Azure services.
+
 •	To enable Azure AD authentication for an Azure SQL Database or Azure Synapse Analytics instance, you need to create an Azure AD server-level or database-level principal and grant it appropriate permissions.
+
 •	You can create an Azure AD principal by using the Azure portal, Azure PowerShell, or Azure CLI.
+
 •	Once you have created an Azure AD principal, you can use it to connect to your Azure SQL Database or Azure Synapse Analytics instance using Azure AD authentication.
+
 •	To enable Azure AD authentication for Azure Data Lake Storage Gen2, you need to create an Azure AD application and grant it appropriate permissions.
+
 •	You can create an Azure AD application by using the Azure portal or Azure PowerShell.
+
 •	Once you have created an Azure AD application, you can use it to authenticate requests to your Azure Data Lake Storage Gen2 account by using OAuth 2.0.
-Enable database auditing
+
+### Enable database auditing
 •	Azure provides the capability to audit database activities such as queries, login events, and changes to schema or data.
+
 •	Auditing can be enabled on the server or database level and requires an Azure Storage account to store audit logs.
+
 •	To enable auditing for a server or database, navigate to the Azure portal and select the server or database, then click on "Auditing" in the menu.
+
 •	Select the events to audit and configure the audit logs storage settings.
+
 •	Auditing can also be configured using Azure PowerShell, Azure CLI, or ARM templates.
+
 •	Audit logs can be viewed and analyzed using Azure Monitor or third-party tools.
-Identify use cases for the Microsoft Purview governance portal
+
+### Identify use cases for the Microsoft Purview governance portal
 Microsoft Purview governance portal is used to manage and govern your organization's data. Some of the use cases for Microsoft Purview governance portal include:
+
 1.	Data discovery and classification - Purview helps you discover and classify your organization's data assets, and provides a unified view of your data landscape.
+
 2.	Data cataloging - Purview allows you to catalog your data assets, making it easy for users to find, understand, and use the data they need.
+
 3.	Data lineage and impact analysis - Purview provides a detailed view of the lineage of your data, helping you understand how it is transformed and used across your organization.
+
 4.	Data privacy and compliance - Purview helps you comply with data privacy regulations and policies by providing a centralized platform to manage data access and permissions.
+
 5.	Data analytics and insights - Purview integrates with other Azure services to provide powerful analytics and insights on your data assets.
-Implement data classification of sensitive information by using the Microsoft Purview governance portal
+
+### Implement data classification of sensitive information by using the Microsoft Purview governance portal
+
 To implement data classification of sensitive information by using the Microsoft Purview governance portal, you can follow these steps:
+
 1.	Connect your data sources to Purview: Start by connecting your data sources to the Purview governance portal. This can be done using a range of connectors available in Purview, including for Azure Data Services, on-premises data sources, and SaaS applications.
+
 2.	Discover and scan your data: Use the Purview data discovery and scanning capabilities to identify sensitive data across your data sources. You can create scans based on predefined templates, or define your own custom scans.
+
 3.	Classify your data: Once your scans are complete, use the Purview classification capabilities to assign sensitivity labels to your data. Purview provides built-in classifiers for common data types such as credit card numbers, social security numbers, and personally identifiable information (PII). You can also define your own custom classifiers to identify additional sensitive data types.
+
 4.	Monitor and manage data access: Use Purview's data access management capabilities to control who can access your sensitive data. You can define access policies based on user roles, and set up alerts to notify you when there are unauthorized access attempts.
-5.	Maintain compliance: Use Purview's compliance reporting capabilities to monitor and report on your data governance and compliance efforts. Purview provides prebuilt compliance reports for common regulatory standards such as GDPR and CCPA.
-Plan and implement dynamic masking
+
+5.	Maintain compliance: Use Purview's compliance reporting capabilities to monitor and report on your data governance and compliance efforts.
+ 
+## Purview provides prebuilt compliance reports for common regulatory standards such as GDPR and CCPA.
+### Plan and implement dynamic masking
 •	Dynamic masking is available in Azure SQL Database and SQL Server on-premises.
+
 •	Dynamic masking can be used to mask sensitive data based on various criteria, such as user or role, without altering the data in the database.
+
 •	Dynamic masking can mask data in various formats, such as full or partial masking, format preserving masking, or random masking.
+
 •	You can implement dynamic masking using T-SQL statements or by using the Azure portal or Azure PowerShell.
+
 •	Dynamic masking can be implemented on column level or row level.
+
 •	When implementing dynamic masking, you should carefully consider the sensitivity of the data, the access requirements, and the applicable regulations or compliance standards.
+
 •	Dynamic masking should be tested thoroughly to ensure that it is working as expected and not causing any performance issues or unintended consequences.
-Implement Transparent Database Encryption (TDE)
+
+### Implement Transparent Database Encryption (TDE)
 To implement TDE in Azure SQL Database, you need to follow these steps:
+
 1.	Create a server-level firewall rule to allow traffic from Azure services. This is necessary because the encryption process is performed by an Azure service.
+
 2.	Create a server certificate or use an existing one.
+
 3.	Create a database encryption key (DEK) in the master database.
+
 4.	Encrypt the DEK with the server certificate.
+
 5.	Enable TDE for the database.
+
 Once TDE is enabled, the database files are encrypted at rest. When a user or application connects to the database, the data is automatically decrypted, so there is no impact on the application.
+
 It's important to note that TDE only encrypts the database files at rest. If you need to encrypt data in transit, you will need to use other encryption methods, such as SSL or TLS.
-Recommend when to use Azure SQL Database Always Encrypted
+
+### Recommend when to use Azure SQL Database Always Encrypted
+
 Azure SQL Database Always Encrypted should be used when there is a requirement to protect sensitive data such as personally identifiable information (PII) or financial information from unauthorized access or data breaches. With Always Encrypted, sensitive data is encrypted at rest, in transit, and in use, providing end-to-end encryption and minimizing the risk of data breaches. The encryption keys are managed outside of the database, and only authorized parties have access to the keys, making it more difficult for attackers to gain access to the sensitive data. Always Encrypted is particularly useful for scenarios where third-party applications or services need to access the database, but the database owner wants to ensure that sensitive data is protected even if the third-party system is compromised.
-Manage security operations (25–30%)
-Plan, implement, and manage governance for security
-Create, assign, and interpret security policies and initiatives in Azure Policy
+
+# Manage security operations (25–30%)
+## Plan, implement, and manage governance for security
+### Create, assign, and interpret security policies and initiatives in Azure Policy
+
 •	Azure Policy is a service in Azure that allows you to create, assign, and manage policies that enforce rules and effects over resources in Azure.
+
 •	A policy definition is a JSON file that describes the policy and its associated rules and effects. You can create policy definitions using the Azure Policy service, the Azure portal, Azure PowerShell, Azure CLI, or Azure Resource Manager templates.
+
 •	A policy effect is the action that is taken when a resource violates a policy rule. There are two types of effects: deny and audit. A deny effect blocks the resource from being created or modified, while an audit effect logs the violation but allows the resource to be created or modified.
+
 •	A policy initiative is a collection of policy definitions that are grouped together for ease of management. You can create custom initiatives or use built-in initiatives provided by Azure.
+
 •	Initiatives are assigned to a scope, which can be a management group, subscription, or resource group. Policies within the initiative are then enforced at that scope.
+
 •	You can interpret the results of policy enforcement using the Azure Policy Compliance dashboard, which provides an overview of the compliance status for your resources and policies.
+
 •	Azure Policy integrates with Azure Security Center, allowing you to use policies to assess and remediate security issues in your environment.
-Configure security settings by using Azure Blueprint
+
+### Configure security settings by using Azure Blueprint
 •	Azure Blueprint is a service in Azure that allows you to define a repeatable set of Azure resources that implements and adheres to an organization's standards, patterns, and requirements.
+
 •	Azure Blueprint provides a framework for creating and managing composable artifacts such as policies, role assignments, resource templates, and resource groups.
+
 •	Blueprint artifacts can be versioned and published to different environments, such as development, test, or production, to ensure consistency across multiple deployments.
+
 •	You can use Azure Blueprint to configure security settings by defining a set of security policies, such as network security groups, virtual network rules, encryption keys, and RBAC permissions, that are applied consistently across all Azure resources in a subscription or resource group.
+
 •	When creating a blueprint, you can specify the security requirements for your environment and include the appropriate policies to enforce those requirements.
+
 •	Once a blueprint is published, it can be assigned to a management group, subscription, or resource group to apply the defined policies to the resources within that scope.
+
 •	You can monitor compliance and track changes to blueprint assignments using Azure Policy and Azure Resource Graph.
+
 •	Azure Blueprint integrates with Azure DevOps and other CI/CD tools, allowing you to automate the deployment of blueprint artifacts and enforce security policies as part of your pipeline.
-Deploy secure infrastructures by using a landing zone
+
+### Deploy secure infrastructures by using a landing zone
 •	A landing zone is a cloud infrastructure environment that is designed to provide a secure, scalable, and compliant foundation for hosting business workloads in the cloud.
+
 •	A landing zone typically includes a set of core Azure services, such as virtual networks, security groups, storage accounts, and monitoring tools, that are deployed and configured according to best practices and security standards.
+
 •	A landing zone provides a consistent and repeatable way to deploy Azure resources and enforce security policies across multiple subscriptions, resource groups, and regions.
+
 •	You can deploy a landing zone using Azure native tools, such as Azure Resource Manager templates, Azure Blueprints, and Azure Policy, or third-party solutions, such as Terraform and Ansible.
+
 •	A landing zone can be customized to meet the specific requirements of an organization by adding or removing services, configuring settings, and defining policies.
+
 •	A landing zone can also be integrated with other Azure services, such as Azure Security Center, Azure Sentinel, and Azure Active Directory, to provide additional layers of security and compliance.
+
 •	A landing zone can be updated and maintained over time using automated pipelines and configuration management tools, such as Azure DevOps, GitHub Actions, and PowerShell DSC.
+
 •	A landing zone can be extended to other cloud platforms and on-premises environments by using hybrid cloud solutions, such as Azure Arc and Azure Stack.
-Create and configure an Azure Key Vault
+
+### Create and configure an Azure Key Vault
 •	Azure Key Vault is a cloud service that allows you to store and manage cryptographic keys, certificates, and secrets, such as connection strings and passwords, in a secure and centralized location.
+
 •	To create a new Azure Key Vault, you can use the Azure portal, Azure CLI, Azure PowerShell, or Azure Resource Manager templates.
+
 •	When creating a new Azure Key Vault, you must specify a unique name, a resource group, a location, and an access policy that defines who can manage and access the key vault resources.
+
 •	Azure Key Vault supports multiple types of keys, including RSA, EC, and symmetric keys. You can generate new keys in Azure Key Vault or import existing keys from other sources.
+
 •	Azure Key Vault also supports managing digital certificates and secrets, such as passwords and connection strings, as well as storing and retrieving large data blobs.
+
 •	Access to Azure Key Vault resources can be controlled using Azure RBAC, Azure AD authentication, and firewall rules. You can also enable Azure Virtual Network service endpoints to restrict access to the key vault from specific IP addresses or networks.
+
 •	Azure Key Vault integrates with other Azure services, such as Azure App Service, Azure VMs, and Azure Functions, to provide secure access to keys, secrets, and certificates from within those services.
+
 •	Azure Key Vault also supports backup and restore operations to protect against accidental deletion or corruption of key vault resources, as well as logging and auditing to track access and usage of key vault resources.
-Recommend when to use a Dedicated HSM
+
+### Recommend when to use a Dedicated HSM
 •	Regulatory compliance: If your organization is subject to regulatory requirements for data protection, such as PCI DSS, HIPAA, or FIPS, you may need to use a Dedicated HSM to meet those requirements. Dedicated HSMs are designed to meet the highest levels of security and compliance standards and are certified by third-party auditors.
+
 •	High-value assets: If you are managing highly sensitive data or assets, such as cryptographic keys for financial transactions, intellectual property, or national security, you may want to use a Dedicated HSM to protect against theft or unauthorized access. Dedicated HSMs are designed to provide tamper-resistant hardware protection for cryptographic keys and other secrets.
+
 •	Scale and performance: If you need to manage a large number of cryptographic keys or require high-performance cryptographic operations, a Dedicated HSM can provide the necessary scalability and throughput to meet those requirements. Dedicated HSMs are designed to handle thousands or even millions of cryptographic operations per second, depending on the model.
+
 •	Multi-tenant environments: If you are running a multi-tenant cloud environment, such as a public or private cloud, you may want to use a Dedicated HSM to provide isolation and segregation of cryptographic keys and secrets between tenants. Dedicated HSMs can provide secure partitions and key management services to ensure that keys are not shared or exposed between tenants.
+
 •	Hybrid cloud scenarios: If you need to manage cryptographic keys and secrets across multiple cloud and on-premises environments, you may want to use a Dedicated HSM to provide a consistent and secure key management solution. Dedicated HSMs can be integrated with other cloud services and on-premises applications to provide a unified key management experience.
-Configure access to Key Vault, including vault access policies and Azure Role Based Access Control
+
+### Configure access to Key Vault, including vault access policies and Azure Role Based Access Control
 •	Access to Azure Key Vault resources can be controlled using two main methods: Azure RBAC and Vault Access Policies.
+
 •	Azure RBAC is used to grant permissions at the subscription, resource group, or resource level. You can assign roles to users, groups, or applications to control what they can do within Azure Key Vault. For example, you can grant a user the "Key Vault Contributor" role to allow them to manage keys and secrets in a specific key vault.
+
 •	Vault Access Policies are used to control access to individual keys, secrets, and certificates within a key vault. You can create access policies to grant permissions to specific users, groups, or applications for specific keys, secrets, or certificates. For example, you can create an access policy to grant a specific application the ability to read a secret value from a key vault.
+
 •	When creating a new access policy, you can specify the permissions (such as get, list, set, delete) that are granted to the principal (user, group, or application). You can also specify whether the principal can manage the key vault itself, or just the specific resource within the key vault.
+
 •	Azure Key Vault also supports Azure AD authentication, which allows users to authenticate using their Azure AD credentials instead of using a key or certificate. You can configure Azure AD authentication when creating the key vault or by updating the key vault settings later.
+
 •	Azure Key Vault also supports firewall rules, which allow you to control which IP addresses or ranges can access the key vault over the internet. You can create firewall rules when creating the key vault or by updating the key vault settings later.
+
 •	When configuring access to Azure Key Vault, it's important to follow the principle of least privilege, which means granting only the necessary permissions to users, groups, or applications to perform their intended tasks. This helps minimize the risk of unauthorized access to sensitive data or resources.
-Manage certificates, secrets, and keys
+
+### Manage certificates, secrets, and keys
 •	Azure Key Vault can be used to manage and store certificates, secrets, and keys. These can include SSL/TLS certificates, API keys, passwords, and cryptographic keys for data encryption and decryption.
+
 •	To manage certificates, you can import certificates into Azure Key Vault or generate a new certificate using a certificate signing request (CSR). You can also configure certificate renewal settings to ensure that certificates are automatically renewed before they expire.
+
 •	To manage secrets, you can store sensitive data such as connection strings, passwords, and API keys in Azure Key Vault. Secrets can be created and updated programmatically using Azure Key Vault APIs or through the Azure portal.
+
 •	To manage keys, you can create and store cryptographic keys in Azure Key Vault. Keys can be generated using various algorithms such as RSA, AES, and elliptic curve cryptography (ECC). You can also import existing keys into Azure Key Vault or use Azure Key Vault to generate new keys.
+
 •	Azure Key Vault supports various cryptographic operations such as encrypting and decrypting data using keys, signing and verifying data using keys, and wrapping and unwrapping keys. These operations can be performed programmatically using Azure Key Vault APIs or through the Azure portal.
+
 •	Azure Key Vault also provides features for key rotation, versioning, and backup and restore. Key rotation allows you to periodically change cryptographic keys to help mitigate the risk of key compromise. Versioning allows you to create multiple versions of a key or certificate to support rolling upgrades and compatibility with legacy applications. Backup and restore allows you to create backups of your keys and certificates to protect against data loss.
+
 •	When managing certificates, secrets, and keys in Azure Key Vault, it's important to follow best practices for security and compliance, such as using strong encryption algorithms, enforcing access controls, and monitoring key usage and access.
-Configure key rotation
+
+### Configure key rotation
 •	Key rotation is the process of regularly changing cryptographic keys to help mitigate the risk of key compromise. It is an important security practice for managing cryptographic keys.
+
 •	Azure Key Vault supports key rotation for managing keys, certificates, and secrets. You can configure key rotation for a key vault, a specific key or certificate, or a specific secret.
+
 •	To configure key rotation for a key vault, you can enable the key vault's "Soft Delete" feature, which allows you to recover deleted keys and enables key versioning. You can also configure a retention period for deleted keys to help prevent accidental deletion.
+
 •	To configure key rotation for a specific key or certificate, you can set a rotation policy that specifies the interval at which the key or certificate should be rotated. The rotation policy can be set to a specific number of days or a specific date and time.
+
 •	When a key or certificate is rotated, a new version of the key or certificate is generated and the old version is marked as inactive. The new version can then be used for encrypting or decrypting data or for signing and verifying data.
+
 •	When rotating keys or certificates, it's important to consider the impact on applications that use the keys or certificates. You may need to update applications to use the new keys or certificates and ensure that old keys or certificates are no longer used.
+
 •	Key rotation should be performed on a regular basis, such as every 90 days, to help mitigate the risk of key compromise. This interval can be adjusted based on the level of risk and the sensitivity of the data being protected.
+
 •	When configuring key rotation, it's important to follow best practices for security and compliance, such as using strong encryption algorithms, enforcing access controls, and monitoring key usage and access.
-Configure backup and recovery of certificates, secrets, and keys
+
+### Configure backup and recovery of certificates, secrets, and keys
 •	Azure Key Vault provides features for backing up and restoring certificates, secrets, and keys to protect against data loss.
+
 •	Backing up certificates, secrets, and keys allows you to create a secure copy of the data that can be used to recover the data in case of accidental deletion, corruption, or other types of data loss.
+
 •	To backup a certificate, secret, or key in Azure Key Vault, you can use the Azure portal, Azure CLI, Azure PowerShell, or Azure Key Vault APIs. The backup can be stored in a secure location such as an Azure Storage account or on-premises storage.
+
 •	To restore a backed-up certificate, secret, or key, you can use the Azure portal, Azure CLI, Azure PowerShell, or Azure Key Vault APIs. The restored data is returned to the same key vault or to a different key vault.
+
 •	When restoring a certificate, secret, or key, a new version of the data is created with a new identifier. This allows you to recover the data without overwriting existing data.
+
 •	It's important to secure the backups of certificates, secrets, and keys to prevent unauthorized access. Backups should be encrypted using strong encryption algorithms and stored in a secure location.
+
 •	It's also important to regularly test the backup and recovery process to ensure that backups are being created correctly and can be restored in case of a data loss event.
+
 •	When configuring backup and recovery of certificates, secrets, and keys, it's important to follow best practices for security and compliance, such as using strong encryption algorithms, enforcing access controls, and monitoring backup and recovery activities.
-Manage security posture by using Microsoft Defender for Cloud
-Identify and remediate security risks by using the Microsoft Defender for Cloud Secure Score and Inventory
+
+## Manage security posture by using Microsoft Defender for Cloud
+### Identify and remediate security risks by using the Microsoft Defender for Cloud Secure Score and Inventory
+
 •	Microsoft Defender for Cloud (formerly known as Azure Security Center) provides a Secure Score and Inventory dashboard that helps organizations identify and remediate security risks in their Azure environment.
+
 •	The Secure Score provides a quantitative assessment of an organization's security posture by measuring how well the organization's security controls align with best practices and industry standards. The score ranges from 0 to 100, with a higher score indicating a more secure environment.
+
 •	The Secure Score provides recommendations for improving an organization's security posture based on the organization's current configuration and usage of Azure services. The recommendations can be prioritized based on the potential impact and ease of implementation.
 •	The Secure Score also provides a trend over time of the organization's security posture, allowing organizations to track their progress in improving their security posture.
+
 •	The Inventory dashboard provides a comprehensive view of an organization's assets and their security status. It allows organizations to see all the Azure resources and virtual machines (VMs) in their environment and identify those that are at risk of security threats.
+
 •	The Inventory dashboard provides detailed information about each asset, including its security configuration, compliance status, and risk level. This information can be used to identify and remediate security risks.
+
 •	The Inventory dashboard also allows organizations to create and manage security policies to enforce security standards across their environment. Organizations can define policies to automatically enforce security controls and remediate security risks.
+
 •	Microsoft Defender for Cloud also provides alerts and notifications for security events and threats detected in an organization's environment. These alerts can be used to quickly identify and remediate security risks.
+
 •	When using Microsoft Defender for Cloud to identify and remediate security risks, it's important to follow best practices for security and compliance, such as keeping systems up to date, using strong authentication and access controls, and monitoring for suspicious activity.
-Assess compliance against security frameworks and Microsoft Defender for Cloud
+
+### Assess compliance against security frameworks and Microsoft Defender for Cloud
 •	Compliance refers to the adherence to security standards, regulations, and policies. Assessing compliance is an important part of maintaining a secure and compliant environment in Azure.
+
 •	Microsoft Defender for Cloud provides several compliance assessments against industry standards such as CIS, NIST, PCI DSS, and ISO 27001. These assessments help organizations measure their security posture against best practices and identify areas where they need to improve their security controls.
+
 •	The compliance assessments in Microsoft Defender for Cloud provide a score for each control, along with a list of recommendations for improving the security posture.
+
 •	Microsoft Defender for Cloud also provides a regulatory compliance dashboard that helps organizations assess their compliance with regulatory standards such as GDPR, HIPAA, and SOC 2. The dashboard provides a summary of the compliance status, along with detailed information about the compliance requirements and recommendations for remediation.
+
 •	Microsoft Defender for Cloud provides continuous monitoring of the environment to identify security risks and compliance issues. It provides alerts and notifications for security events and threats, which can be used to quickly remediate issues and maintain compliance.
+
 •	To assess compliance against security frameworks and Microsoft Defender for Cloud, organizations should regularly review and evaluate their security controls, policies, and procedures. They should also conduct regular vulnerability assessments and penetration testing to identify weaknesses in their environment.
+
 •	Organizations should also implement a security and compliance management program that includes policies, procedures, and training to ensure that everyone in the organization understands their roles and responsibilities in maintaining a secure and compliant environment.
+
 •	It's important to follow best practices for security and compliance, such as using strong authentication and access controls, regularly updating systems, and monitoring for suspicious activity. Organizations should also document their security controls and procedures, and regularly review and update them to ensure they remain effective.
-Add industry and regulatory standards to Microsoft Defender for Cloud
+
+### Add industry and regulatory standards to Microsoft Defender for Cloud
 •	Microsoft Defender for Cloud allows organizations to add their own industry and regulatory standards to the compliance assessment framework. This feature is called Custom Regulatory Compliance.
+
 •	Custom Regulatory Compliance allows organizations to define their own compliance requirements and assess their compliance against those requirements.
+
 •	To add a custom compliance standard, organizations must define the compliance requirements in a YAML file and upload the file to Microsoft Defender for Cloud.
+
 •	The YAML file should include the compliance requirements, controls, and mappings to Microsoft Defender for Cloud's built-in compliance assessments.
+
 •	Once the custom compliance standard is added, organizations can use Microsoft Defender for Cloud to assess their compliance against the standard and receive recommendations for remediation.
-•	Custom Regulatory Compliance allows organizations to tailor their compliance assessments to their specific industry or regulatory requirements. It can also help organizations maintain compliance with internal policies and procedures.
+
+•	Custom Regulatory Compliance allows organizations to tailor their compliance assessments to their specific industry or regulatory requirements.
+ 
+### It can also help organizations maintain compliance with internal policies and procedures.
 •	When adding custom compliance standards to Microsoft Defender for Cloud, it's important to ensure that the requirements are clear and measurable. The controls should be specific and actionable, and the mappings to Microsoft Defender for Cloud's built-in assessments should be accurate.
+
 •	It's also important to regularly review and update the custom compliance standards to ensure they remain relevant and effective.
+
 •	Adding custom compliance standards to Microsoft Defender for Cloud can help organizations maintain a comprehensive view of their compliance posture and identify areas where they need to improve their security controls.
-Add custom initiatives to Microsoft Defender for Cloud
+
+### Add custom initiatives to Microsoft Defender for Cloud
 •	Microsoft Defender for Cloud provides a set of built-in security policies and initiatives that organizations can use to monitor and enforce compliance with security best practices.
+
 •	Custom initiatives in Microsoft Defender for Cloud allow organizations to define their own security policies and initiatives and enforce them across their environment.
+
 •	Custom initiatives can be created using Azure Policy, which is a service that helps organizations enforce compliance with policies and rules for their resources.
+
 •	To create a custom initiative, organizations define the policy using Azure Policy's policy definition language (PDL) and then publish it to their environment.
+
 •	Custom initiatives can be created to enforce specific security controls, such as requiring multi-factor authentication for administrative accounts or ensuring that all virtual machines are encrypted.
+
 •	Once a custom initiative is published, it can be assigned to resources within the environment. Microsoft Defender for Cloud will then monitor compliance with the initiative and provide recommendations for remediation.
+
 •	Custom initiatives can help organizations maintain a consistent security posture across their environment and enforce compliance with internal policies and procedures.
+
 •	When creating custom initiatives, it's important to ensure that the policies are clear and measurable. The policies should be specific and actionable, and the enforcement should be aligned with the organization's security objectives.
+
 •	It's also important to regularly review and update the custom initiatives to ensure they remain relevant and effective.
+
 •	Adding custom initiatives to Microsoft Defender for Cloud can help organizations improve their security posture and reduce the risk of security breaches and compliance issues.
-Connect hybrid cloud and multi-cloud environments to Microsoft Defender for Cloud
+
+### Connect hybrid cloud and multi-cloud environments to Microsoft Defender for Cloud
 •	Microsoft Defender for Cloud can be integrated with hybrid cloud and multi-cloud environments to provide a unified view of an organization's security posture.
+
 •	To connect hybrid cloud and multi-cloud environments to Microsoft Defender for Cloud, organizations can use connectors or agents that are designed to work with specific cloud platforms.
+
 •	Connectors and agents provide a way to collect security data from cloud resources, such as virtual machines, storage accounts, and databases, and send it to Microsoft Defender for Cloud for analysis and remediation.
+
 •	Microsoft provides connectors and agents for popular cloud platforms, such as Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure.
+
 •	The connectors and agents can be configured to collect different types of security data, such as logs, metrics, and events, and send them to Microsoft Defender for Cloud for analysis.
+
 •	Once the security data is received by Microsoft Defender for Cloud, it can be analyzed and compared to known security threats and vulnerabilities. Microsoft Defender for Cloud can then provide recommendations for remediation to help organizations improve their security posture.
+
 •	Integrating hybrid cloud and multi-cloud environments with Microsoft Defender for Cloud can help organizations maintain a unified view of their security posture and identify security risks across all of their cloud resources.
+
 •	When integrating hybrid cloud and multi-cloud environments with Microsoft Defender for Cloud, it's important to ensure that the connectors and agents are properly configured and secured. It's also important to ensure that the security data is being sent to Microsoft Defender for Cloud in a timely and secure manner.
+
 •	Adding hybrid cloud and multi-cloud environments to Microsoft Defender for Cloud can help organizations improve their security posture and reduce the risk of security breaches and compliance issues.
-Identify and monitor external assets by using Microsoft Defender External Attack Surface Management
+
+### Identify and monitor external assets by using Microsoft Defender External Attack Surface Management
 •	Microsoft Defender External Attack Surface Management (EASM) is a cloud-based solution that helps organizations identify and monitor their external attack surface.
+
 •	EASM can scan the internet and other external data sources to identify an organization's assets that are publicly exposed, such as web applications, domain names, and IP addresses.
+
 •	EASM provides a unified view of an organization's external attack surface, allowing organizations to identify and prioritize vulnerabilities and threats.
+
 •	Once the external assets are identified, EASM can continuously monitor them for changes and provide alerts when new assets are added or removed or when vulnerabilities are identified.
+
 •	EASM can also integrate with other Microsoft security solutions, such as Microsoft Defender for Endpoint and Azure Sentinel, to provide a comprehensive view of an organization's security posture.
+
 •	EASM can be configured to comply with regulations such as General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), and Payment Card Industry Data Security Standard (PCI DSS) by enabling options such as the deletion of collected data.
+
 •	By identifying and monitoring external assets with EASM, organizations can reduce the risk of security breaches and compliance issues by proactively addressing vulnerabilities and threats in their external attack surface.
+
 •	To use EASM, organizations need to onboard their external assets to the EASM portal, where they can be managed and monitored.
+
 •	EASM can also provide recommendations for improving an organization's external attack surface, such as removing unused or unnecessary assets and implementing security controls for critical assets.
+
 •	EASM can help organizations improve their security posture and reduce the risk of external attacks by providing a centralized view of their external attack surface and identifying potential vulnerabilities and threats.
-Configure and manage threat protection by using Microsoft Defender for Cloud
-Enable workload protection services in Microsoft Defender for Cloud, including Microsoft Defender for Storage, Databases, Containers, App Service, Key Vault, Resource Manager, and DNS
+
+## Configure and manage threat protection by using Microsoft Defender for Cloud
+### Enable workload protection services in Microsoft Defender for Cloud, including Microsoft Defender for Storage, Databases, Containers, App Service, Key Vault, Resource Manager, and DNS
+
 •	Microsoft Defender for Cloud provides workload protection services for various cloud resources, such as storage, databases, containers, app service, key vault, resource manager, and DNS.
+
 •	To enable workload protection services in Microsoft Defender for Cloud, organizations need to onboard the respective resources to the Microsoft Defender for Cloud portal and configure the appropriate policies for each workload.
+
 •	Microsoft Defender for Storage provides security for Azure Blob Storage by analyzing access patterns, detecting anomalies, and blocking suspicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Microsoft Defender for Databases provides security for Azure SQL Database and Azure Database for MySQL by analyzing queries, detecting anomalies, and blocking malicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Microsoft Defender for Containers provides security for container workloads running in Azure Kubernetes Service (AKS) by analyzing images, detecting vulnerabilities, and blocking malicious activities. It can also integrate with Azure Security Center for enhanced security insights.
+
 •	Microsoft Defender for App Service provides security for Azure App Service by analyzing requests, detecting anomalies, and blocking malicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Microsoft Defender for Key Vault provides security for Azure Key Vault by monitoring access, detecting anomalies, and blocking suspicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Microsoft Defender for Resource Manager provides security for Azure Resource Manager by monitoring activities, detecting anomalies, and blocking malicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Microsoft Defender for DNS provides security for Azure DNS by analyzing queries, detecting anomalies, and blocking malicious activities. It can also integrate with Azure Sentinel for advanced threat detection and remediation.
+
 •	Enabling workload protection services in Microsoft Defender for Cloud can help organizations detect and remediate security threats in their cloud resources, reducing the risk of security breaches and compliance issues.
+
 •	When enabling workload protection services in Microsoft Defender for Cloud, it's important to configure the appropriate policies and alerts to ensure that suspicious activities are detected and remediated in a timely manner.
+
 •	Microsoft Defender for Cloud provides a centralized view of an organization's cloud security posture, allowing organizations to identify and prioritize vulnerabilities and threats across their workloads.
-Configure Microsoft Defender for Servers
+
+### Configure Microsoft Defender for Servers
 •	Microsoft Defender for Servers is a security solution that provides advanced threat protection for Windows Servers running on-premises, in the cloud, or in hybrid environments.
+
 •	To configure Microsoft Defender for Servers, organizations need to install and activate the Microsoft Defender for Servers agent on their Windows Servers.
+
 •	After installation, the Microsoft Defender for Servers agent can be configured using Group Policy, PowerShell, or the Microsoft Endpoint Manager console.
+
 •	Organizations can configure Microsoft Defender for Servers to perform various security tasks, such as real-time malware detection and removal, network protection, attack surface reduction, and endpoint detection and response.
+
 •	Microsoft Defender for Servers can also integrate with Azure Security Center to provide a centralized view of an organization's security posture and to identify and prioritize vulnerabilities and threats across their Windows Servers.
+
 •	Microsoft Defender for Servers supports various deployment modes, such as standalone, hybrid, and cloud-managed. Organizations can choose the deployment mode that best suits their requirements and environment.
+
 •	To ensure optimal performance and protection, organizations should regularly update the Microsoft Defender for Servers agent and configure the appropriate policies and exclusions for their Windows Servers.
+
 •	Microsoft Defender for Servers can help organizations detect and remediate security threats in their Windows Servers, reducing the risk of security breaches and compliance issues.
+
 •	When configuring Microsoft Defender for Servers, it's important to follow best practices and industry standards to ensure that the security solution is configured correctly and effectively.
+
 •	Microsoft Defender for Servers provides a comprehensive set of security features and capabilities that can help organizations protect their Windows Servers from advanced threats and attacks.
-Configure Microsoft Defender for Azure SQL Database
+
+### Configure Microsoft Defender for Azure SQL Database
 •	Microsoft Defender for Azure SQL Database is a security solution that provides advanced threat protection for Azure SQL Database instances.
+
 •	To configure Microsoft Defender for Azure SQL Database, organizations need to enable the Advanced Threat Protection (ATP) feature for their Azure SQL Database instance. ATP can be enabled through the Azure Portal or Azure PowerShell.
+
 •	After enabling ATP, organizations can configure various security policies, such as vulnerability assessment, threat detection, and data classification, to protect their Azure SQL Database instance.
+
 •	Microsoft Defender for Azure SQL Database can help organizations detect and remediate security threats, such as SQL injection attacks, brute-force attacks, and data exfiltration attempts.
+
 •	Microsoft Defender for Azure SQL Database can also integrate with Azure Security Center to provide a centralized view of an organization's security posture and to identify and prioritize vulnerabilities and threats across their Azure SQL Database instances.
+
 •	When configuring Microsoft Defender for Azure SQL Database, it's important to follow best practices and industry standards to ensure that the security solution is configured correctly and effectively.
+
 •	Microsoft Defender for Azure SQL Database provides a comprehensive set of security features and capabilities that can help organizations protect their Azure SQL Database instances from advanced threats and attacks.
+
 •	Organizations can also leverage other Azure security services, such as Azure Key Vault and Azure Active Directory, to enhance the security of their Azure SQL Database instances and to comply with industry and regulatory requirements.
+
 •	Regular monitoring, maintenance, and testing of Microsoft Defender for Azure SQL Database can help organizations ensure that their Azure SQL Database instances are protected against evolving security threats and vulnerabilities.
-Manage and respond to security alerts in Microsoft Defender for Cloud
+
+### Manage and respond to security alerts in Microsoft Defender for Cloud
 •	Microsoft Defender for Cloud provides real-time threat protection and security insights across an organization's hybrid cloud and multi-cloud environments.
+
 •	When a security threat is detected by Microsoft Defender for Cloud, an alert is generated and sent to the appropriate security personnel for investigation and response.
+
 •	To manage and respond to security alerts in Microsoft Defender for Cloud, organizations can use the Microsoft Defender for Cloud portal or integrate with their existing Security Information and Event Management (SIEM) solution.
+
 •	The Microsoft Defender for Cloud portal provides a unified view of an organization's security posture, including security alerts, security recommendations, and compliance assessments.
+
 •	Organizations can configure the alert notifications and severity levels based on their security policies and requirements.
+
 •	When a security alert is generated, organizations should investigate and triage the alert to determine its severity, impact, and root cause. This may involve analyzing the affected resources, reviewing the threat intelligence, and conducting a risk assessment.
+
 •	Depending on the severity and type of the security threat, organizations may need to take immediate actions, such as blocking the attacker, containing the threat, or remediating the vulnerability.
+
 •	Microsoft Defender for Cloud provides automated response capabilities that enable organizations to quickly mitigate security threats, such as isolating the affected resource, quarantining the suspicious file, or applying a security patch.
+
 •	Organizations should also review and analyze the security alerts and response data to identify trends, patterns, and gaps in their security posture. This can help organizations improve their security operations and prevent future security incidents.
+
 •	Regular monitoring and tuning of security alerts and response processes can help organizations ensure that their security operations are effective and efficient in detecting, mitigating, and responding to security threats.
-Configure workflow automation by using Microsoft Defender for Cloud
+
+### Configure workflow automation by using Microsoft Defender for Cloud
 •	Microsoft Defender for Cloud provides workflow automation capabilities to help organizations automate and streamline their security operations and incident response processes.
+
 •	Workflow automation in Microsoft Defender for Cloud is based on the integration with Microsoft Power Automate, which is a cloud-based service that enables organizations to create automated workflows and business processes.
+
 •	To configure workflow automation in Microsoft Defender for Cloud, organizations can create custom workflows in Microsoft Power Automate and use the Microsoft Defender for Cloud connectors to connect to the security alerts and actions in Microsoft Defender for Cloud.
+
 •	Organizations can use workflow automation in Microsoft Defender for Cloud to automate various security operations, such as incident response, threat remediation, and compliance management.
+
 •	For example, organizations can create a workflow that automatically assigns a security incident to a specific security team member, sends an email notification to the security manager, and creates a ticket in the organization's incident management system.
+
 •	Microsoft Defender for Cloud also provides pre-built workflows, known as playbooks, that organizations can use as a starting point for their own custom workflows. Playbooks are designed to automate common security scenarios, such as ransomware attacks, compromised accounts, and phishing attempts.
+
 •	Organizations can customize the pre-built playbooks to fit their specific security policies and requirements, and they can also create their own playbooks from scratch.
+
 •	Workflow automation in Microsoft Defender for Cloud can help organizations improve their security operations by reducing manual efforts, increasing efficiency and accuracy, and enabling faster response to security incidents.
+
 •	Regular monitoring and testing of workflow automation in Microsoft Defender for Cloud can help organizations ensure that their automated workflows are effective and reliable in detecting and responding to security threats.
-Evaluate vulnerability scans from Microsoft Defender for Server
+
+### Evaluate vulnerability scans from Microsoft Defender for Server
 •	Microsoft Defender for Server provides vulnerability assessment capabilities that help organizations identify and remediate security vulnerabilities in their Windows Server environments.
+
 •	Vulnerability assessment in Microsoft Defender for Server is based on the integration with the Common Vulnerabilities and Exposures (CVE) database, which is a publicly available repository of security vulnerabilities and exposures.
+
 •	To perform a vulnerability assessment in Microsoft Defender for Server, organizations can initiate a scan of their Windows Server environment, either manually or on a scheduled basis.
+
 •	The vulnerability scan in Microsoft Defender for Server checks the installed software and operating system components for known vulnerabilities and exposures, based on the CVE database.
+
 •	After the vulnerability scan is complete, Microsoft Defender for Server provides a report of the identified vulnerabilities, along with their severity level and recommended remediation actions.
+
 •	Organizations can use the vulnerability assessment report from Microsoft Defender for Server to prioritize their remediation efforts and address the most critical vulnerabilities first.
+
 •	Organizations can also customize the vulnerability assessment settings in Microsoft Defender for Server, such as the frequency of the scans, the scope of the assessment, and the severity level thresholds for reporting vulnerabilities.
+
 •	Microsoft Defender for Server also provides integration with other security tools and services, such as Microsoft Intune, System Center Configuration Manager (SCCM), and Azure Security Center, to provide a more comprehensive and integrated approach to vulnerability management.
+
 •	Regular monitoring and testing of the vulnerability assessment in Microsoft Defender for Server can help organizations ensure that their Windows Server environments are secure and compliant with their security policies and standards.
-Configure and manage security monitoring and automation solutions
-Monitor security events by using Azure Monitor
+
+## Configure and manage security monitoring and automation solutions
+### Monitor security events by using Azure Monitor
 •	Azure Monitor is a cloud-based monitoring solution that helps organizations collect, analyze, and act on telemetry data from their applications, infrastructure, and services in Azure and on-premises environments.
 •	Azure Monitor provides a unified platform for monitoring and alerting on security events and threats across the entire organization, including Azure resources, hybrid cloud, and multi-cloud environments.
 •	Azure Monitor offers several security-related features, including log analytics, metrics, alerts, and dashboards, that can help organizations detect and respond to security threats and events.
