@@ -83,123 +83,225 @@
 ##Manage authentication by using Azure AD
 ### Configure Microsoft Entra Verified ID
 •	Enable Azure AD MFA: To use Microsoft Authenticator for Azure AD verification, you'll need to enable Azure AD Multi-Factor Authentication (MFA) for your organization. This can be done in the Azure portal under the "Security" section.
+
 •	Install Microsoft Authenticator: Microsoft Authenticator can be downloaded for free from the app store of your mobile device. Once installed, follow the on-screen prompts to set up the app.
+
 •	Register Your Account: After installing Microsoft Authenticator, you'll need to register your account. In the Azure portal, go to the "Users" section and select the user for whom you want to enable MFA. Click on "Manage Multi-Factor Authentication" and then select "Enable" next to the user's name. Follow the on-screen prompts to register the user's account with Microsoft Authenticator.
+
 •	Set Verification Preferences: You can configure the verification preferences for your users in the Azure portal. This includes setting the default method of verification, as well as enabling or disabling specific verification methods such as phone call or text message.
+
 •	Test the Verification Process: Once you've configured Microsoft Authenticator for Azure AD verification, test the verification process to ensure that it's working properly. Try logging in to a test account and verifying your identity using Microsoft Authenticator.
+
 •	Monitor and Manage MFA: Regularly monitor and manage Azure AD MFA to ensure that your organization's resources are properly protected. Use the Azure AD portal to view MFA usage and manage MFA settings for your users.
-Implement multi-factor authentication (MFA)
+
+### Implement multi-factor authentication (MFA)
 •	Enable MFA: To use MFA in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Security."
+
 •	Configure MFA Settings: Once you have enabled MFA, you can configure the settings for your organization. This includes specifying which users are required to use MFA and which authentication methods they can use.
+
 •	Choose Authentication Methods: Azure AD supports several authentication methods for MFA, including phone call, text message, mobile app notification, and third-party authenticator apps like Microsoft Authenticator.
+
 •	Educate Users: It's important to educate your users on the importance of MFA and how to use it. Make sure they understand how to set up MFA on their devices and how to use it to verify their identities when accessing your organization's resources.
+
 •	Monitor Usage: Regularly monitor MFA usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view MFA usage and manage MFA settings for your users.
+
 •	Customize Policies: Azure AD allows you to customize MFA policies based on your organization's security requirements. This includes specifying which users are required to use MFA, which authentication methods they can use, and under what circumstances MFA is required.
+
 •	Test MFA: Before rolling out MFA to your entire organization, it's important to test it thoroughly. Try logging in to a test account and verifying your identity using MFA to make sure it's working properly.
-Implement passwordless authentication
+
+### Implement passwordless authentication
 •	Enable Passwordless Authentication: To use passwordless authentication in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Authentication methods."
+
 •	Choose Authentication Methods: Azure AD supports several passwordless authentication methods, including Windows Hello for Business, Microsoft Authenticator, and FIDO2 security keys.
+
 •	Educate Users: It's important to educate your users on the importance of passwordless authentication and how to use it. Make sure they understand how to set up passwordless authentication on their devices and how to use it to verify their identities when accessing your organization's resources.
+
 •	Configure Authentication Methods: Once you have chosen your passwordless authentication methods, you can configure the settings for each method. This includes specifying which users are required to use passwordless authentication and which authentication methods they can use.
+
 •	Monitor Usage: Regularly monitor passwordless authentication usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view authentication usage and manage authentication settings for your users.
+
 •	Customize Policies: Azure AD allows you to customize passwordless authentication policies based on your organization's security requirements. This includes specifying which users are required to use passwordless authentication, which authentication methods they can use, and under what circumstances passwordless authentication is required.
+
 •	Test Passwordless Authentication: Before rolling out passwordless authentication to your entire organization, it's important to test it thoroughly. Try logging in to a test account and verifying your identity using passwordless authentication to make sure it's working properly.
 Implement password protection
+
 •	Enable Password Protection: To use password protection in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Password protection."
+
 •	Configure Password Protection Policies: Once you have enabled password protection, you can configure the settings for your organization's password protection policies. This includes specifying the minimum password length, complexity requirements, and password expiration policies.
+
 •	Educate Users: It's important to educate your users on the importance of strong passwords and how to create them. Make sure they understand the password protection policies in place and how to create passwords that meet those requirements.
+
 •	Monitor Password Usage: Regularly monitor password usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view password usage and manage password protection policies for your users.
+
 •	Customize Password Policies: Azure AD allows you to customize password policies based on your organization's security requirements. This includes specifying the minimum password length, complexity requirements, and password expiration policies.
+
 •	Test Password Protection: Before rolling out password protection to your entire organization, it's important to test it thoroughly. Try creating test accounts with different password policies to make sure they are working properly.
+
 •	Implement Additional Security Measures: Password protection is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication, to further protect your organization's resources.
 Implement single sign-on (SSO)
+
 •	Enable SSO: To use SSO in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Enterprise applications."
+
 •	Configure Enterprise Applications: Once you have enabled SSO, you can configure the settings for each enterprise application in your organization. This includes specifying the SSO method and the user sign-in and sign-out URLs.
+
 •	Add Users: Add users to the enterprise application so they can access it using SSO. You can add users individually or in bulk using a CSV file.
+
 •	Customize SSO Settings: Azure AD allows you to customize SSO settings based on your organization's security requirements. This includes specifying which users are allowed to use SSO and under what circumstances SSO is required.
+
 •	Test SSO: Before rolling out SSO to your entire organization, it's important to test it thoroughly. Try logging in to an enterprise application and verifying that SSO is working properly.
+
 •	Monitor SSO Usage: Regularly monitor SSO usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view SSO usage and manage SSO settings for your users.
+
 •	Implement Additional Security Measures: SSO is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication, to further protect your organization's resources.
-Integrate single sign on (SSO) and identity providers
+
+### Integrate single sign on (SSO) and identity providers
 •	Identify Identity Providers: Before integrating SSO and identity providers, identify which identity providers you want to use. Azure AD supports a variety of identity providers, including Microsoft accounts, Google, Facebook, and Twitter.
+
 •	Configure Enterprise Applications: Once you have identified the identity providers you want to use, you can configure the settings for each enterprise application in your organization. This includes specifying the SSO method and the user sign-in and sign-out URLs.
+
 •	Configure Identity Providers: Configure each identity provider you want to use to work with Azure AD. This includes creating an application in the identity provider's portal, configuring SSO settings, and providing Azure AD with the identity provider's metadata.
+
 •	Test SSO: Before rolling out SSO to your entire organization, it's important to test it thoroughly. Try logging in to an enterprise application using each identity provider and verifying that SSO is working properly.
+
 •	Customize SSO Settings: Azure AD allows you to customize SSO settings based on your organization's security requirements. This includes specifying which users are allowed to use SSO and under what circumstances SSO is required.
+
 •	Monitor SSO Usage: Regularly monitor SSO usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view SSO usage and manage SSO settings for your users.
+
 •	Implement Additional Security Measures: SSO is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication, to further protect your organization's resources.
-Recommend and enforce modern authentication protocols
+
+### Recommend and enforce modern authentication protocols
+
 •	Enable Modern Authentication: To use modern authentication in Azure AD, you need to enable it for your organization. This can be done in the Azure portal by going to the "Azure Active Directory" section and selecting "Security."
+
 •	Recommend Modern Authentication: Once modern authentication is enabled, it's important to recommend its use to your users. Modern authentication protocols, such as OAuth 2.0 and OpenID Connect, provide stronger security and greater flexibility than older protocols like Basic Authentication.
+
 •	Enforce Modern Authentication: To ensure that your organization's resources are properly protected, it's important to enforce the use of modern authentication protocols. This can be done by creating Conditional Access policies that require the use of modern authentication for specific applications or users.
+
 •	Monitor Authentication Usage: Regularly monitor authentication usage to ensure that your organization's resources are properly protected. Use the Azure AD portal to view authentication logs and manage authentication settings for your users.
+
 •	Implement Additional Security Measures: Modern authentication is just one part of a comprehensive security strategy. Consider implementing additional security measures, such as multi-factor authentication and password protection policies, to further protect your organization's resources.
 Manage authorization by using Azure AD
 Configure Azure role permissions for management groups, subscriptions, resource groups, and resources
+
 •	Understand Azure RBAC: Azure Role-Based Access Control (RBAC) is used to manage access to Azure resources. RBAC allows you to assign roles to users, groups, or applications, which determine their permissions to manage resources.
+
 •	Identify the Scope of Permissions: Before configuring Azure role permissions, identify the scope of permissions needed. Azure RBAC allows you to assign roles at the management group, subscription, resource group, or resource level.
+
 •	Assign Built-In Roles: Azure provides a set of built-in roles that can be assigned to users or groups. These roles include Owner, Contributor, Reader, and User Access Administrator, among others. Each role provides a set of permissions that allow users to manage Azure resources.
+
 •	Create Custom Roles: Azure also allows you to create custom roles with specific permissions tailored to your organization's needs. Custom roles can be created using Azure PowerShell or the Azure portal.
+
 •	Use Resource Locks: Resource locks can be used to prevent accidental deletion or modification of resources. Resource locks can be applied at the resource group or resource level, and can be configured to be either read-only or delete-protected.
+
 •	Monitor Role Permissions: Regularly monitor role permissions to ensure that users and groups have the appropriate level of access to Azure resources. Use the Azure portal to view role assignments and audit logs.
+
 •	Use Azure Policy: Azure Policy can be used to enforce compliance with organizational policies and standards. Azure Policy can be used to enforce specific permissions, such as requiring multi-factor authentication for certain roles.
-Assign built-in roles in Azure AD
+
+### Assign built-in roles in Azure AD
 •	Understand Azure AD Roles: Azure AD provides a set of built-in roles that can be assigned to users or groups. These roles provide permissions to manage Azure AD resources, such as users, groups, applications, and policies.
+
 •	Identify the Scope of Permissions: Before assigning Azure AD roles, identify the scope of permissions needed. Azure AD roles can be assigned at the directory, application, or resource level.
+
 •	Assign Built-In Roles: Azure AD provides a set of built-in roles, such as Global Administrator, User Administrator, Application Administrator, and Helpdesk Administrator, among others. Each role provides a set of permissions that allow users to manage Azure AD resources.
+
 •	Create Custom Roles: Azure AD also allows you to create custom roles with specific permissions tailored to your organization's needs. Custom roles can be created using Azure AD PowerShell or the Azure portal.
+
 •	Assign Roles to Users or Groups: Once roles have been created or identified, they can be assigned to users or groups. This can be done using the Azure AD portal or Azure AD PowerShell.
+
 •	Monitor Role Assignments: Regularly monitor role assignments to ensure that users and groups have the appropriate level of access to Azure AD resources. Use the Azure AD portal to view role assignments and audit logs.
+
 •	Use Azure AD Privileged Identity Management: Azure AD Privileged Identity Management can be used to manage and monitor access to privileged roles in Azure AD. Azure AD Privileged Identity Management allows you to grant just-in-time access to roles and monitor usage to ensure that privileged access is properly managed.
-Assign built-in roles in Azure
+
+### Assign built-in roles in Azure
 •	Understand Azure RBAC: Azure Role-Based Access Control (RBAC) is used to manage access to Azure resources. RBAC allows you to assign roles to users, groups, or applications, which determine their permissions to manage resources.
+
 •	Identify the Scope of Permissions: Before assigning Azure roles, identify the scope of permissions needed. Azure roles can be assigned at the management group, subscription, resource group, or resource level.
+
 •	Assign Built-In Roles: Azure provides a set of built-in roles, such as Owner, Contributor, Reader, and User Access Administrator, among others. Each role provides a set of permissions that allow users to manage Azure resources.
+
 •	Create Custom Roles: Azure also allows you to create custom roles with specific permissions tailored to your organization's needs. Custom roles can be created using Azure PowerShell or the Azure portal.
+
 •	Assign Roles to Users or Groups: Once roles have been created or identified, they can be assigned to users or groups. This can be done using the Azure portal, Azure PowerShell, or Azure CLI.
+
 •	Use Resource Locks: Resource locks can be used to prevent accidental deletion or modification of resources. Resource locks can be applied at the resource group or resource level, and can be configured to be either read-only or delete-protected.
+
 •	Monitor Role Assignments: Regularly monitor role assignments to ensure that users and groups have the appropriate level of access to Azure resources. Use the Azure portal to view role assignments and audit logs.
-Create and assign custom roles, including Azure roles and Azure AD roles
+
+### Create and assign custom roles, including Azure roles and Azure AD roles
 •	Understand the Need for Custom Roles: Custom roles can be created to provide specific permissions tailored to your organization's needs. This can be useful when the built-in roles do not provide the necessary level of access or when you want to restrict access to certain resources.
+
 •	Identify the Scope of Permissions: Before creating custom roles, identify the scope of permissions needed. Custom roles can be created at the management group, subscription, resource group, or resource level.
+
 •	Create Custom Roles: Azure provides several options for creating custom roles, including Azure Portal, Azure PowerShell, and Azure CLI. In Azure AD, custom roles can be created using Azure AD PowerShell or the Azure portal.
+
 •	Define Permissions: When creating custom roles, define the specific permissions required for the role. This can be done using role-based access control (RBAC) definitions, which define the actions that can be performed on resources.
+
 •	Assign Roles to Users or Groups: Once custom roles have been created, they can be assigned to users or groups. This can be done using the Azure portal, Azure PowerShell, or Azure CLI.
+
 •	Monitor Role Assignments: Regularly monitor role assignments to ensure that users and groups have the appropriate level of access to Azure resources. Use the Azure portal to view role assignments and audit logs.
+
 •	Use Resource Locks: Resource locks can be used to prevent accidental deletion or modification of resources. Resource locks can be applied at the resource group or resource level, and can be configured to be either read-only or delete-protected.
-Implement and manage Microsoft Entra Permissions Management
+
+### Implement and manage Microsoft Entra Permissions Management
 •	Understand Microsoft Intune Permissions: Microsoft Intune is a cloud-based service that allows you to manage mobile devices and applications. To manage Intune, you need to understand the different types of permissions and roles available.
+
 •	Identify the Scope of Permissions: Intune permissions can be assigned at different levels, such as the tenant, the Intune service, or specific components like device management or app management.
+
 •	Assign Built-In Roles: Intune provides a set of built-in roles, such as Global Administrator, Intune Administrator, Help Desk Operator, and Policy Manager, among others. Each role provides a set of permissions that allow users to manage Intune resources.
+
 •	Create Custom Roles: Intune also allows you to create custom roles with specific permissions tailored to your organization's needs. Custom roles can be created using the Azure portal, Intune PowerShell, or the Microsoft Graph API.
+
 •	Assign Roles to Users or Groups: Once roles have been created or identified, they can be assigned to users or groups. This can be done using the Azure portal, Intune PowerShell, or the Microsoft Graph API.
+
 •	Monitor Role Assignments: Regularly monitor role assignments to ensure that users and groups have the appropriate level of access to Intune resources. Use the Intune console to view role assignments and audit logs.
+
 •	Use Resource Scopes: Resource scopes can be used to restrict access to specific resources. Resource scopes can be applied to users or groups, and can be configured to be either read-only or delete-protected.
-Configure Azure AD Privileged Identity Management (PIM)
+
+### Configure Azure AD Privileged Identity Management (PIM)
 •	Understand the Need for Privileged Identity Management: In many organizations, there are certain privileged accounts that have access to critical resources and data. These accounts are high-value targets for attackers, so it's important to monitor and manage them closely.
+
 •	Configure PIM: Azure AD Privileged Identity Management allows you to manage privileged access to resources in Azure AD and other Microsoft Online Services. To configure PIM, you need to be a Global Administrator or a Privileged Role Administrator.
+
 •	Create Roles: PIM allows you to create custom roles based on the permissions required for a specific job function. For example, you can create a role that allows users to reset passwords but not create new users.
+
 •	Assign Roles: Once roles are created, they can be assigned to users or groups. PIM allows you to assign roles permanently or for a specific duration of time.
+
 •	Use Approval Workflows: PIM also allows you to configure approval workflows for high-risk actions. For example, if a user requests elevated access to a resource, an approval workflow can be triggered that requires another user to approve the request.
+
 •	Monitor Activity: PIM provides detailed activity logs that allow you to monitor privileged access to resources. You can also configure alerts to notify you of unusual activity.
+
 •	Conduct Audits: PIM provides reports that allow you to conduct audits of privileged access to resources. These reports can be used to demonstrate compliance with regulations or internal policies.
-Configure role management and access reviews by using Microsoft Entra Identity Governance
+
+### Configure role management and access reviews by using Microsoft Entra Identity Governance
 •	Understand the Need for Identity Governance: In many organizations, there are multiple systems, applications, and data stores that hold sensitive information. To ensure security and compliance, it's important to have a centralized approach to managing access to these resources.
+
 •	Configure Role Management: Microsoft Entra Identity Governance allows you to manage roles across multiple systems and applications. You can create and manage roles centrally and apply them to different resources as needed.
+
 •	Configure Access Reviews: Access reviews are periodic evaluations of user access to resources. They help ensure that users have the right level of access to resources and that access is granted and removed in a timely manner.
+
 •	Use Approval Workflows: Microsoft Entra Identity Governance allows you to configure approval workflows for high-risk actions. For example, if a user requests elevated access to a resource, an approval workflow can be triggered that requires another user to approve the request.
+
 •	Monitor Activity: Microsoft Entra Identity Governance provides detailed activity logs that allow you to monitor access to resources. You can also configure alerts to notify you of unusual activity.
+
 •	Conduct Audits: Microsoft Entra Identity Governance provides reports that allow you to conduct audits of access to resources. These reports can be used to demonstrate compliance with regulations or internal policies.
+
 •	Implement Separation of Duties: Separation of duties is the concept of dividing critical tasks among multiple people to prevent fraud or errors. Microsoft Entra Identity Governance allows you to implement separation of duties by defining policies that ensure users do not have conflicting roles.
 Implement Conditional Access policies
+
 •	Understand the Need for Conditional Access: Conditional Access allows you to control access to your organization's resources based on conditions such as the user's location, device, or risk level. This helps ensure that only authorized users with trusted devices are able to access sensitive resources.
+
 •	Configure Conditional Access Policies: Azure provides a wide range of conditions and controls that can be used to configure Conditional Access policies. For example, you can require multi-factor authentication for users accessing resources from a new or untrusted device, or block access to resources from certain geographic locations.
+
 •	Apply Policies to Specific Users and Groups: Conditional Access policies can be applied to specific users or groups, allowing you to tailor access controls based on individual roles and responsibilities.
+
 •	Monitor and Report on Policy Activity: Azure provides detailed reporting on Conditional Access policy activity, allowing you to monitor user access and policy effectiveness. You can also configure alerts to notify you of policy violations.
+
 •	Leverage Third-Party Integrations: Azure supports integration with a range of third-party services, such as security information and event management (SIEM) platforms, to provide enhanced monitoring and threat detection capabilities.
+
 •	Stay Up-to-Date with Best Practices: As the threat landscape evolves, it's important to stay up-to-date with best practices for configuring Conditional Access policies. Microsoft regularly updates its recommendations based on the latest threat intelligence.
-Manage application access in Azure AD
-Manage access to enterprise applications in Azure AD, including OAuth permission grants
+
+##Manage application access in Azure AD
+### Manage access to enterprise applications in Azure AD, including OAuth permission grants
 •	Understand the Need for Access Management: Enterprise applications are critical assets that contain sensitive information and resources. To maintain security, it's important to manage access to these applications based on users' roles and responsibilities.
 •	Configure Application Access: Azure AD provides a range of options to manage access to enterprise applications, such as requiring multi-factor authentication, limiting access based on user location, or requiring device compliance.
 •	Manage OAuth Permission Grants: OAuth is an authorization framework that allows users to grant third-party applications access to their resources without giving out their credentials. Azure AD provides the ability to manage OAuth permission grants to ensure only authorized applications have access to user data.
