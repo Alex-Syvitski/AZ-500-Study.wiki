@@ -791,101 +791,188 @@
 •	To configure network isolation for AKS, you can use the following Azure networking features:
 
 Virtual Network (VNet): AKS clusters are deployed into a VNet, which provides network isolation and traffic filtering for the nodes and pods in the cluster. You can create a new VNet or use an existing VNet to deploy your AKS cluster.
+
 •	Network Security Groups (NSGs): AKS uses NSGs to control inbound and outbound traffic to the nodes and pods in the cluster. You can create custom NSGs and associate them with the AKS subnets to control the traffic flow between the nodes and services.
+
 •	Azure Firewall: You can deploy Azure Firewall to provide centralized network security and traffic filtering for your AKS clusters. Azure Firewall can be deployed in a hub-and-spoke architecture to provide secure communication between different VNets and AKS clusters.
+
 •	VNet peering: You can use VNet peering to connect VNets in different regions or subscriptions and enable communication between different AKS clusters. VNet peering allows you to extend the VNet address space and enable cross-premises connectivity for your AKS clusters.
+
 •	To configure Advanced network isolation for AKS, you can use the following Azure networking features:
+
 •	Azure Private Link: Azure Private Link allows you to expose your AKS services over a private endpoint within your VNet, instead of a public IP address. Private Link provides secure and private communication between AKS services and clients within the same VNet or peered VNets.
+
 •	Azure Private DNS: Azure Private DNS allows you to configure a private domain name system (DNS) zone within your VNet and map AKS services to a private DNS name. Private DNS provides name resolution and DNS caching for AKS services within the same VNet or peered VNets.
+
 •	VNet peering: VNet peering allows you to connect VNets in different regions or subscriptions and enable communication between different AKS clusters. VNet peering enables private communication between AKS clusters over the Microsoft backbone network.
-Secure and monitor AKS
+
+### Secure and monitor AKS
 •	Use Azure RBAC to control access to AKS resources.
+
 •	Use Azure Private Link to securely connect to AKS API server and Azure Container Registry.
+
 •	Use Azure Policy to enforce compliance and security standards.
+
 •	Use Azure Security Center to monitor and detect threats.
+
 •	Use Kubernetes RBAC to control access to Kubernetes resources.
+
 •	Use Kubernetes Network Policies to restrict network traffic between pods.
+
 •	Use Kubernetes Secrets to store sensitive information.
+
 •	Use Azure Monitor to monitor AKS clusters, applications, and infrastructure.
+
 •	Use Log Analytics to analyze and troubleshoot issues in AKS.
+
 •	Use container image scanning tools to detect vulnerabilities in container images.
+
 •	Use Azure Key Vault to securely store and manage secrets and keys used by AKS applications.
+
 •	Use Azure Active Directory for authentication and authorization of AKS cluster access.
+
 •	Use Azure AD Pod Identity to manage identity of pods running in AKS.
-Configure authentication for AKS
+
+### Configure authentication for AKS
+
 •	Use Azure Active Directory (Azure AD) to authenticate users and applications.
+
 •	Configure Azure AD integration with AKS using the Azure CLI or Azure portal.
+
 •	Use role-based access control (RBAC) to control access to Kubernetes resources.
+
 •	Create Kubernetes service accounts for applications and assign them to specific roles or clusters.
+
 •	Use Kubernetes secrets to store and manage sensitive information like API keys and credentials.
+
 •	Use Azure AD Pod Identity to assign identities to pods running in AKS.
+
 •	Use Kubernetes Authentication and Authorization plugins to control access to Kubernetes resources.
+
 •	Use Azure AD groups to manage access to AKS clusters and resources.
+
 •	Use Azure AD Application Roles to assign roles to applications and manage access to AKS resources.
+
 •	Use Azure AD Conditional Access policies to enforce access policies and security controls.
-Configure security monitoring for Azure Container Instances (ACIs)
+
+### Configure security monitoring for Azure Container Instances (ACIs)
 •	Use Azure Security Center to monitor ACI containers for vulnerabilities and threats.
+
 •	Enable container monitoring in Azure Monitor to collect and analyze logs and metrics from ACI containers.
+
 •	Use Azure Log Analytics to monitor and troubleshoot issues in ACI containers.
+
 •	Enable Azure Network Watcher to monitor network traffic to and from ACI containers.
+
 •	Use Azure Application Insights to monitor application performance and errors in ACI containers.
+
 •	Use container image scanning tools to detect vulnerabilities in container images used by ACI.
+
 •	Use Azure Key Vault to securely store and manage secrets and keys used by ACI applications.
+
 •	Use Azure AD Pod Identity to manage identity of pods running in ACI.
+
 •	Use Azure AD authentication and authorization to control access to ACI resources.
+
 •	Use RBAC to control access to ACI resources.
+
 •	Enable auditing of ACI containers using Azure Policy or Azure Security Center.
-Configure security monitoring for Azure Container Apps (ACAs)
+
+### Configure security monitoring for Azure Container Apps (ACAs)
 •	Use Azure Security Center to monitor ACA containers for vulnerabilities and threats.
+
 •	Enable container monitoring in Azure Monitor to collect and analyze logs and metrics from ACA containers.
+
 •	Use Azure Log Analytics to monitor and troubleshoot issues in ACA containers.
+
 •	Enable Azure Network Watcher to monitor network traffic to and from ACA containers.
+
 •	Use Azure Application Insights to monitor application performance and errors in ACA containers.
+
 •	Use container image scanning tools to detect vulnerabilities in container images used by ACA.
+
 •	Use Azure Key Vault to securely store and manage secrets and keys used by ACA applications.
+
 •	Use Azure AD Pod Identity to manage identity of pods running in ACA.
+
 •	Use Azure AD authentication and authorization to control access to ACA resources.
+
 •	Use RBAC to control access to ACA resources.
+
 •	Enable auditing of ACA containers using Azure Policy or Azure Security Center.
-Manage access to Azure Container Registry (ACR)
+
+### Manage access to Azure Container Registry (ACR)
 •	Use Azure AD to authenticate users and services to ACR.
+
 •	Use ACR's built-in roles (such as ACR Administrator, ACR Contributor, and ACR Reader) to grant access to ACR resources.
+
 •	Use Azure role-based access control (RBAC) to grant granular access to ACR resources, such as repositories and tags.
+
 •	Use Azure AD groups to manage access to ACR resources for multiple users and services.
+
 •	Use ACR webhooks to integrate with external services and trigger actions based on events in ACR, such as new image pushes or repository deletions.
+
 •	Use ACR geo-replication to replicate ACR images across multiple regions for improved availability and performance.
+
 •	Use Azure Private Link to securely access ACR over a private endpoint within your virtual network.
+
 •	Use ACR's built-in policies to enforce compliance and security requirements on container images stored in ACR.
+
 •	Use Azure Policy to enforce organizational policies and compliance requirements on ACR resources.
-Configure disk encryption, including Azure Disk Encryption (ADE), encryption as host, and confidential disk encryption
+
+### Configure disk encryption, including Azure Disk Encryption (ADE), encryption as host, and confidential disk encryption
 •	Azure Disk Encryption (ADE) is a built-in disk encryption solution for Azure Virtual Machines (VMs) that uses the BitLocker feature of Windows and the dm-crypt feature of Linux to encrypt data at rest.
+
 •	ADE uses Azure Key Vault to manage and store encryption keys.
+
 •	Encryption as host is a new feature in Azure that allows customers to bring their own encryption keys (BYOK) for disk encryption on Azure VMs. This feature uses Azure Disk Encryption (ADE) to perform the actual encryption of the disks, but the encryption keys are managed by the customer.
+
 •	Confidential disk encryption is a new feature in Azure that provides encryption of data at rest using hardware-based Trusted Platform Module (TPM) technology. This feature is available for Azure VMs and Azure Managed Disks, and uses virtualization-based security (VBS) to protect encryption keys and data.
+
 •	Confidential disk encryption requires VMs to be deployed on Azure Confidential Computing (ACC) infrastructure.
+
 •	To configure disk encryption using ADE, you need to create an Azure Key Vault and configure a key and a key policy for ADE to use.
+
 •	You also need to enable encryption on the VM's OS disk or data disks, either during VM creation or by using Azure PowerShell or Azure CLI.
+
 •	Encryption as host requires you to bring your own encryption keys and upload them to Azure Key Vault.
+
 •	You also need to configure Azure Disk Encryption (ADE) to use the customer-managed keys for disk encryption.
+
 •	Confidential disk encryption requires you to deploy VMs on ACC infrastructure and configure the disks to use the confidential computing technology.
-Recommend security configurations for Azure API Management
+
+### Recommend security configurations for Azure API Management
 •	Use Azure AD for authentication: Azure API Management allows you to integrate with Azure Active Directory (Azure AD) to authenticate users and authorize access to your APIs. This provides a secure and scalable way to manage access to your APIs and can be integrated with other Azure services for advanced security features like conditional access and multi-factor authentication.
+
 •	Use HTTPS for secure communication: Use HTTPS to encrypt the communication between clients and your API Management instance. You can use a custom domain name and a certificate from a trusted certificate authority (CA) to secure your API Management instance.
+
 •	Implement rate limiting: Implementing rate limiting can help prevent abuse and protect your APIs from excessive traffic or denial-of-service (DoS) attacks. You can configure rate limits based on IP address, user, or subscription.
+
 •	Use IP restrictions: Use IP restrictions to allow access to your APIs only from trusted IP addresses. This can help prevent unauthorized access and protect your APIs from attacks like cross-site request forgery (CSRF) and SQL injection.
+
 •	Implement OAuth2.0 for authorization: Azure API Management supports OAuth2.0 authorization flows for granting access to your APIs. This can help you control access to your APIs and manage user permissions.
+
 •	Use API keys: Use API keys to authenticate clients and track usage of your APIs. You can create multiple keys for each API and revoke them as needed to control access.
+
 •	Implement logging and monitoring: Use Azure Monitor and API Management logs to monitor usage and detect suspicious activity. You can also use Application Insights to monitor performance and troubleshoot issues.
-Plan and implement security for storage
-Configure access control for storage accounts
+
+## Plan and implement security for storage
+### Configure access control for storage accounts
 •	Use Azure Role-Based Access Control (RBAC): Azure RBAC allows you to assign roles to users, groups, and applications to control access to Azure resources. You can assign roles at the subscription, resource group, or resource level.
+
 •	Grant permissions: Use RBAC to grant permissions to users or groups to access specific storage accounts. You can assign roles such as Storage Account Contributor, Storage Account Owner, or Storage Account Reader to control access to the storage account.
+
 •	Use shared access signatures (SAS): Use SAS to grant temporary access to specific resources or containers within a storage account. You can set permissions and expiration times for SAS tokens.
+
 •	Use virtual networks: Use virtual networks to restrict access to storage accounts to specific IP addresses or ranges. You can configure firewall and virtual network settings to allow access from specific virtual networks and subnets.
+
 •	Use service endpoints: Use service endpoints to allow access to storage accounts only from within a virtual network. This can help secure your storage accounts by limiting access to only trusted networks.
+
 •	Use network rules: Use network rules to allow or deny access to storage accounts based on IP address ranges. You can configure network rules to allow access from specific IP addresses or ranges and block all other traffic.
+
 •	Monitor access: Use Azure Monitor to monitor access to storage accounts and detect suspicious activity. You can enable logging and auditing to track changes and access to your storage accounts.
-Manage life cycle for storage account access keys
+
+### Manage life cycle for storage account access keys
 •	Access keys are used to authenticate requests to Azure storage accounts.
 •	Storage accounts have two access keys, which are used for redundancy and to allow for key rotation.
 •	Azure recommends using Azure Active Directory (Azure AD) for authentication to storage accounts whenever possible.
