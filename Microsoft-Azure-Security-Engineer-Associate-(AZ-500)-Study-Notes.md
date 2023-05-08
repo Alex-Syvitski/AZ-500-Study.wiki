@@ -123,7 +123,8 @@
 •	Customize Policies: Azure AD allows you to customize passwordless authentication policies based on your organization's security requirements. This includes specifying which users are required to use passwordless authentication, which authentication methods they can use, and under what circumstances passwordless authentication is required.
 
 •	Test Passwordless Authentication: Before rolling out passwordless authentication to your entire organization, it's important to test it thoroughly. Try logging in to a test account and verifying your identity using passwordless authentication to make sure it's working properly.
-Implement password protection
+
+### Implement password protection
 
 •	Enable Password Protection: To use password protection in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Password protection."
 
@@ -303,103 +304,183 @@ Implement Conditional Access policies
 ## Manage application access in Azure AD
 ### Manage access to enterprise applications in Azure AD, including OAuth permission grants
 •	Understand the Need for Access Management: Enterprise applications are critical assets that contain sensitive information and resources. To maintain security, it's important to manage access to these applications based on users' roles and responsibilities.
+
 •	Configure Application Access: Azure AD provides a range of options to manage access to enterprise applications, such as requiring multi-factor authentication, limiting access based on user location, or requiring device compliance.
+
 •	Manage OAuth Permission Grants: OAuth is an authorization framework that allows users to grant third-party applications access to their resources without giving out their credentials. Azure AD provides the ability to manage OAuth permission grants to ensure only authorized applications have access to user data.
+
 •	Use Azure AD App Proxy: Azure AD App Proxy provides secure remote access to on-premises applications without requiring VPN connectivity. This allows users to access applications from anywhere, while maintaining a secure connection and consistent access controls.
+
 •	Monitor Application Access: Azure provides detailed reporting and analytics on application access activity, allowing you to monitor user access and policy effectiveness. You can also configure alerts to notify you of policy violations.
+
 •	Leverage Third-Party Integrations: Azure supports integration with a range of third-party services, such as security information and event management (SIEM) platforms, to provide enhanced monitoring and threat detection capabilities.
 
 ### Manage app registrations in Azure AD
 •	Understand App Registrations: App registrations in Azure AD are used to represent apps that need to access resources, such as APIs, on behalf of a user or organization. These apps can be registered as either single-tenant or multi-tenant, depending on the intended use case.
+
 •	Create App Registrations: You can create app registrations in Azure AD using the Azure portal or programmatically using Azure AD Graph API or Microsoft Graph API.
+
 •	Configure App Permissions: App permissions are used to grant access to resources, such as APIs, on behalf of users or organizations. You can configure app permissions for app registrations in Azure AD, which allows you to manage access to resources at the application level.
+
 •	Manage Secrets: Secrets, such as passwords or certificates, are used to authenticate an app with Azure AD. You can manage app secrets for app registrations in Azure AD to ensure that only authorized apps can access your resources.
+
 •	Monitor App Activity: Azure provides detailed reporting and analytics on app activity, allowing you to monitor app registrations and their access to resources. You can also configure alerts to notify you of potential threats.
+
 •	Leverage Third-Party Integrations: Azure supports integration with a range of third-party services, such as security information and event management (SIEM) platforms, to provide enhanced monitoring and threat detection capabilities.
 
 ### Configure app registration permission scopes
 •	Understand App Permissions: App permissions are used to grant an app access to resources, such as APIs, on behalf of a user or organization. When an app is registered in Azure AD, it can be assigned specific permissions to access resources.
+
 •	Configure Permission Scopes: Permission scopes are used to define the level of access an app has to specific resources. For example, an app may be granted read-only access to a particular API, or it may be granted read and write access.
+
 •	Grant Permissions: Once permission scopes have been defined for an app registration, permissions can be granted to the app. Permissions can be granted either by an administrator or by a user who has consented to the app's access.
+
 •	Manage Permissions: Azure provides tools to manage app permissions, including the ability to revoke permissions if necessary. This is important to maintain the security of your organization's resources and prevent unauthorized access.
+
 •	Monitor App Activity: Azure provides detailed reporting and analytics on app activity, allowing you to monitor app registrations and their access to resources. You can also configure alerts to notify you of potential threats.
+
 •	Leverage Third-Party Integrations: Azure supports integration with a range of third-party services, such as security information and event management (SIEM) platforms, to provide enhanced monitoring and threat detection capabilities.
 
 ### Manage app registration permission consent
 •	Understand App Consent: When an app is registered in Azure AD, it can request permission to access certain resources on behalf of a user or organization. Before access is granted, the user or administrator must consent to the requested permissions.
+
 •	Manage Consent Settings: Azure AD provides various options to manage app consent settings. For example, you can configure whether users are required to consent to permissions, and whether administrators are allowed to consent on behalf of users.
+
 •	Monitor Consent Activity: Azure AD provides detailed reporting and analytics on app consent activity, allowing you to monitor the types of permissions being requested and the frequency of consent.
+
 •	Revoke Consent: Azure AD allows administrators to revoke consent for an app at any time, which immediately revokes the app's access to resources. This is important to maintain the security of your organization's resources and prevent unauthorized access.
+
 •	Configure App Permissions: App permissions can be configured in Azure AD to define the level of access an app has to specific resources. This is important to ensure that apps are only granted the necessary permissions to perform their intended functions.
+
 •	Leverage Third-Party Integrations: Azure AD supports integration with a range of third-party services, such as security information and event management (SIEM) platforms, to provide enhanced monitoring and threat detection capabilities.
-Manage and use service principals
+
+### Manage and use service principals
 •	Understand Service Principals: A service principal is an identity in Azure AD that represents a service or application. It is used to authenticate and authorize access to resources in Azure.
+
 •	Create a Service Principal: A service principal can be created through the Azure Portal or programmatically using Azure CLI or Azure PowerShell.
+
 •	Assign Permissions: Once a service principal is created, it can be assigned permissions to access resources in Azure. This can be done through Azure Portal or programmatically using Azure CLI or Azure PowerShell.
+
 •	Manage Service Principals: Azure AD provides various tools to manage service principals. For example, you can view and update the properties of a service principal, reset the credentials, or delete a service principal.
+
 •	Use Service Principals: Service principals can be used to authenticate and authorize access to resources in Azure. For example, a service principal can be used to access an Azure Key Vault or Azure Storage Account.
+
 •	Secure Service Principals: It's important to secure service principals to prevent unauthorized access to resources. This can be done by following security best practices, such as limiting permissions to only what's necessary, rotating credentials regularly, and monitoring service principal activity.
-Manage managed identities for Azure resources
+
+### Manage managed identities for Azure resources
 •	Understand Managed Identities: A managed identity is an identity in Azure AD that is automatically managed by Azure. It can be used to authenticate and authorize access to resources in Azure, such as Azure Virtual Machines, Azure Functions, and Azure App Service.
+
 •	Create a Managed Identity: A managed identity can be created through the Azure Portal or programmatically using Azure CLI or Azure PowerShell.
+
 •	Assign Permissions: Once a managed identity is created, it can be assigned permissions to access resources in Azure. This can be done through Azure Portal or programmatically using Azure CLI or Azure PowerShell.
+
 •	Use Managed Identities: Managed identities can be used to authenticate and authorize access to resources in Azure. For example, a managed identity can be used to access an Azure Key Vault or Azure Storage Account.
+
 •	Secure Managed Identities: It's important to secure managed identities to prevent unauthorized access to resources. This can be done by following security best practices, such as limiting permissions to only what's necessary, rotating credentials regularly, and monitoring managed identity activity.
+
 •	Manage Managed Identities: Azure provides various tools to manage managed identities. For example, you can view and update the properties of a managed identity, reset the credentials, or delete a managed identity.
-Recommend when to use and configure an Azure AD Application Proxy, including authentication
+
+### Recommend when to use and configure an Azure AD Application Proxy, including authentication
 •	Understand Azure AD Application Proxy: The Azure AD Application Proxy is a service that allows organizations to securely publish internal web applications and access them from anywhere using a web browser or mobile device.
+
 •	Use Cases: Organizations can use Azure AD Application Proxy to publish on-premises web applications, such as SharePoint or Outlook Web Access, and make them accessible to external users without the need for a VPN connection. It can also be used to provide secure access to applications hosted in the cloud, such as Microsoft 365 or Salesforce.
+
 •	Authentication: The Azure AD Application Proxy can be configured to provide authentication for published applications using Azure AD or other identity providers. This ensures that only authorized users can access the applications.
+
 •	Configuration: To configure an application for Azure AD Application Proxy, the organization needs to install a connector on a server in the internal network. The connector communicates with the Azure AD Application Proxy service and forwards traffic to the published application.
+
 •	Security Considerations: Organizations should consider security best practices when configuring Azure AD Application Proxy. For example, they should limit access to the connector server, ensure that published applications are secured with HTTPS, and monitor traffic to detect any suspicious activity.
+
 •	Benefits: Azure AD Application Proxy provides benefits such as simplified application access for external users, reduced infrastructure requirements, and improved security.
-Secure networking (20–25%)
-Plan and implement security for virtual networks
-Plan and implement Network Security Groups (NSGs) and Application Security Groups (ASGs)
+
+# Secure networking (20–25%)
+## Plan and implement security for virtual networks
+### Plan and implement Network Security Groups (NSGs) and Application Security Groups (ASGs)
 •	Network Security Groups (NSGs) filter traffic based on IP addresses, ports, and protocols.
+
 •	Application Security Groups (ASGs) group resources together based on application requirements.
+
 •	Inbound and outbound security rules can be created for each NSG.
+
 •	NSGs can be associated with a virtual network, a subnet, or a network interface.
+
 •	Allow and deny rules can be created, and rules can be prioritized.
+
 •	NSGs can be used to restrict traffic to and from the internet.
+
 •	ASGs can simplify the management of NSGs by applying rules to a group of resources.
-Plan and implement user-defined routes (UDRs)
+
+### Plan and implement user-defined routes (UDRs)
+
 •	User-defined routes (UDRs) allow you to override Azure's default routing for network traffic.
+
 •	UDRs can be created for virtual networks, subnets, and individual network interfaces.
+
 •	UDRs can be used to route traffic through a virtual appliance or VPN connection.
+
 •	UDRs can be created using Azure Portal, Azure CLI, or Azure PowerShell.
+
 •	UDRs can be assigned to virtual machines or network interfaces.
+
 •	When creating UDRs, it's important to consider the order of route tables, as well as the priority and weight of individual routes.
+
 •	UDRs can be used in conjunction with Azure ExpressRoute to establish private connections between on-premises infrastructure and Azure.
-Plan and implement VNET peering or VPN gateway
+
+### Plan and implement VNET peering or VPN gateway
+
 •	VNET peering enables connectivity between two virtual networks in the same region.
+
 •	Peering can be configured between virtual networks in different subscriptions and between virtual networks in different Azure Active Directory tenants.
+
 •	When peering virtual networks, traffic flows directly between them without passing through a gateway or over the public internet.
+
 •	Peered virtual networks can communicate using their private IP addresses.
+
 •	Azure VPN Gateway enables secure connectivity between on-premises infrastructure and Azure virtual networks.
+
 •	VPN Gateway can be configured using either Policy-based VPN or Route-based VPN.
+
 •	VPN Gateway can be used to establish site-to-site VPN connections or point-to-site VPN connections.
+
 •	When using VPN Gateway, traffic is encrypted and travels over the public internet.
-Plan and implement Virtual WAN, including secured virtual hub
+
+### Plan and implement Virtual WAN, including secured virtual hub
 •	Virtual WAN (Wide Area Network) is a networking service that simplifies large-scale connectivity and enables optimized routing of traffic.
+
 •	Virtual WAN allows you to connect and manage multiple VPN and Azure ExpressRoute connections.
+
 •	Virtual WAN supports hub-and-spoke topology, where hubs represent central locations and spokes represent remote locations.
+
 •	Secured Virtual Hub is a hub in Virtual WAN that provides security and connectivity features for spokes.
+
 •	Secured Virtual Hub can be configured with Firewall, Network Virtual Appliances, and Azure Firewall Manager to provide advanced network security features.
+
 •	Secured Virtual Hub also supports automatic failover and global reachability for spokes.
+
 •	Virtual WAN can be configured using Azure Portal, Azure PowerShell, or Azure CLI.
+
 •	Virtual WAN can be monitored using Azure Monitor, and logs can be exported to Azure Log Analytics or third-party SIEM solutions.
-Secure VPN connectivity, including point-to-site and site-to-site
+
+### Secure VPN connectivity, including point-to-site and site-to-site
 •	Virtual Private Network (VPN) is a technology that provides secure connectivity between on-premises infrastructure and Azure virtual networks over the public internet.
+
 •	VPN connections can be configured using Point-to-Site (P2S) or Site-to-Site (S2S) VPN.
+
 •	P2S VPN enables clients to connect to Azure virtual networks from remote locations using VPN clients.
+
 •	S2S VPN enables connectivity between on-premises infrastructure and Azure virtual networks using VPN gateways.
+
 •	Azure VPN Gateway can be configured using either Policy-based VPN or Route-based VPN.
+
 •	VPN Gateway supports P2S VPN connections and S2S VPN connections.
+
 •	VPN Gateway can be configured with various types of VPN devices, such as Cisco ASA, Juniper, and Check Point.
+
 •	VPN Gateway can be configured for high availability and can be monitored using Azure Monitor.
+
 •	VPN Gateway can be integrated with Azure AD for user authentication and authorization.
-Implement encryption over ExpressRoute
+
+### Implement encryption over ExpressRoute
 •	Azure ExpressRoute provides private, dedicated, high-throughput network connectivity between on-premises infrastructure and Azure datacenters.
 •	ExpressRoute can be used to establish connections between on-premises infrastructure and Azure virtual networks or Azure services, such as Azure Storage or Azure SQL Database.
 •	Encryption can be implemented over ExpressRoute to ensure data confidentiality and integrity.
