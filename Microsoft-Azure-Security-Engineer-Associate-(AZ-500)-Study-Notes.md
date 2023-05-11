@@ -1691,9 +1691,12 @@ Azure Automation State Configuration is a service provided by Microsoft Azure th
 Some of the key features of Azure Automation State Configuration include:
 
 •	A declarative, PowerShell-based configuration management system
+
 •	Integration with Azure Automation to allow for remote configuration management of virtual machines and physical servers
+
 •	Support for configuring Windows and Linux machines
-•	Custom script support to allow for the execution of additional configuration tasks
+
+•	Custom script support to allow for the execution of additional configuration tasks````````
 
 Azure Automation State Configuration can be used to ensure that an organization's Azure environment is configured according to best practices and compliance requirements, and to maintain the desired state of the environment over time. By defining a desired state configuration, users can easily apply and enforce consistent configuration settings across their environment, reducing the risk of configuration drift and improving overall security and compliance.
 
@@ -1705,8 +1708,11 @@ Microsoft Graph is a service provided by Microsoft that enables developers to ac
 Some of the key features of Microsoft Graph include:
 
 •	A single API endpoint for accessing data across multiple Microsoft services
+
 •	Rich data models that provide contextual information about data objects
+
 •	Support for querying, creating, updating, and deleting data objects
+
 •	Authentication and authorization through Azure Active Directory (AAD)
 
 Microsoft Graph can be used to build a wide range of applications, including productivity apps, business intelligence tools, and automation workflows. By providing a unified API endpoint for accessing data across multiple Microsoft services, Microsoft Graph simplifies the development process and makes it easier for developers to build applications that integrate with Microsoft services.
@@ -1720,8 +1726,11 @@ User with leaked credentials
 
 MEDIUM RISK
 Sign-ins from anon IP Address
+
 Impossible travel to atypical locations
-Sign-ins from infected devices 
+
+Sign-ins from infected devices
+ 
 Sign-ins from unfamiliar locations
 
 LOW RISK
