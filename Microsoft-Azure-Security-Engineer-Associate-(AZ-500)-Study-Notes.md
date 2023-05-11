@@ -7,6 +7,11 @@ The following study notes were developed using Microsoft Exam guide and ChatGPT.
 ## Secure compute, storage, and databases (20–25%)
 ## Manage security operations (25–30%)
 
+
+
+
+
+
 # Manage identity and access (25–30%)
 ## Manage identities in Azure AD
 ### Secure users in Azure AD
@@ -1663,5 +1668,66 @@ Azure SQL Database Always Encrypted should be used when there is a requirement t
 •	Users can also use PowerShell, REST API, or other scripting and automation tools to integrate with Sentinel and automate security operations and incident response. Sentinel provides a rich set of REST APIs that allow users to query and manipulate Sentinel data programmatically, and PowerShell cmdlets that allow users to automate common tasks in Sentinel.
 
 •	Regular review and optimization of automation rules, playbooks, and workflows can help organizations enhance their incident response capabilities, improve their efficiency and effectiveness, and reduce the risk of human error and delay in response to security threats and incidents.
+
+# Diagrams / SubTopics that may be helpful for exam
+
+### Azure BluePrints
+Azure Blueprints is a service provided by Microsoft Azure that allows users to create a set of pre-defined resources, policies, and configurations that can be automatically deployed to multiple subscriptions or environments within Azure. Azure Blueprints are essentially a declarative way to orchestrate the deployment of various Azure resources, including virtual machines, storage accounts, networking, and more.
+
+Azure Blueprints can be used to establish a baseline set of configurations, policies, and security controls that can be consistently applied across an organization's Azure environment. This can help organizations ensure that their Azure deployments adhere to industry best practices, security standards, and compliance requirements.
+
+Some of the key features of Azure Blueprints include the ability to:
+
+•	Define and version Azure resources and configurations
+•	Assign Azure Blueprint to multiple subscriptions or environments
+•	Implement Azure policies and role-based access control (RBAC)
+•	Automate the deployment of Azure resources and configurations
+
+In summary, Azure Blueprints provide a way for organizations to streamline the deployment of Azure resources and ensure that their Azure environment is consistently configured and secured.
+
+### Azure Automation State Configuration
+Azure Automation State Configuration is a service provided by Microsoft Azure that allows users to define, manage, and enforce configuration settings on their Azure virtual machines and physical servers. With Azure Automation State Configuration, users can create and manage a desired state configuration (DSC) that specifies the state they want their machines to be in, and then deploy and monitor that configuration across their environment.
+
+Some of the key features of Azure Automation State Configuration include:
+
+•	A declarative, PowerShell-based configuration management system
+•	Integration with Azure Automation to allow for remote configuration management of virtual machines and physical servers
+•	Support for configuring Windows and Linux machines
+•	Custom script support to allow for the execution of additional configuration tasks
+
+Azure Automation State Configuration can be used to ensure that an organization's Azure environment is configured according to best practices and compliance requirements, and to maintain the desired state of the environment over time. By defining a desired state configuration, users can easily apply and enforce consistent configuration settings across their environment, reducing the risk of configuration drift and improving overall security and compliance.
+
+In summary, Azure Automation State Configuration provides a way for organizations to manage and enforce configuration settings on their Azure virtual machines and physical servers, and to maintain a desired state configuration across their environment.
+
+### Microsoft Graph
+Microsoft Graph is a service provided by Microsoft that enables developers to access and interact with data from a variety of Microsoft services, including Office 365, OneDrive, SharePoint, and more, through a single REST API endpoint. With Microsoft Graph, developers can build applications that integrate with Microsoft services and can access and manipulate data across those services.
+
+Some of the key features of Microsoft Graph include:
+
+•	A single API endpoint for accessing data across multiple Microsoft services
+•	Rich data models that provide contextual information about data objects
+•	Support for querying, creating, updating, and deleting data objects
+•	Authentication and authorization through Azure Active Directory (AAD)
+
+Microsoft Graph can be used to build a wide range of applications, including productivity apps, business intelligence tools, and automation workflows. By providing a unified API endpoint for accessing data across multiple Microsoft services, Microsoft Graph simplifies the development process and makes it easier for developers to build applications that integrate with Microsoft services.
+
+In summary, Microsoft Graph is a service that provides developers with a unified API endpoint for accessing data from multiple Microsoft services, and enables the development of applications that integrate with those services.
+
+### Sign-in Activity Risk Level
+
+HIGH RISK
+User with leaked credentials
+
+MEDIUM RISK
+Sign-ins from anon IP Address
+Impossible travel to atypical locations
+Sign-ins from infected devices 
+Sign-ins from unfamiliar locations
+
+LOW RISK
+Sign-ins from IP Addresses with suspicious activity
+
+
+
 
 
