@@ -1679,8 +1679,11 @@ Azure Blueprints can be used to establish a baseline set of configurations, poli
 Some of the key features of Azure Blueprints include the ability to:
 
 •	Define and version Azure resources and configurations
+
 •	Assign Azure Blueprint to multiple subscriptions or environments
+
 •	Implement Azure policies and role-based access control (RBAC)
+
 •	Automate the deployment of Azure resources and configurations
 
 In summary, Azure Blueprints provide a way for organizations to streamline the deployment of Azure resources and ensure that their Azure environment is consistently configured and secured.
@@ -1722,9 +1725,11 @@ In summary, Microsoft Graph is a service that provides developers with a unified
 ### Sign-in Activity Risk Level
 
 HIGH RISK
+
 User with leaked credentials
 
 MEDIUM RISK
+
 Sign-ins from anon IP Address
 
 Impossible travel to atypical locations
@@ -1734,6 +1739,7 @@ Sign-ins from infected devices
 Sign-ins from unfamiliar locations
 
 LOW RISK
+
 Sign-ins from IP Addresses with suspicious activity
 
 
