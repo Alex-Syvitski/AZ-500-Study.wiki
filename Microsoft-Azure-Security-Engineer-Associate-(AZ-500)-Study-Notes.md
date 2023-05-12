@@ -1744,6 +1744,8 @@ Sign-ins from IP Addresses with suspicious activity
 
 
 ### Configure Always Encrypted
+Source Article by Microsoft
+https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-database-engine?view=sql-server-ver16
 
 This section provides an overview of setting up Always Encrypted. For details and to get started, see [Tutorial: Getting started with Always Encrypted](https://learn.microsoft.com/en-us/sql/relational-databases/security/encryption/always-encrypted-tutorial-getting-started?view=sql-server-ver16).
 
