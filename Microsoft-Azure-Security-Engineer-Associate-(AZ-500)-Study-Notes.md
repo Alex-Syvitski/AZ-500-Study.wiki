@@ -1791,4 +1791,8 @@ You can perform the above steps using [SQL tools](https://learn.microsoft.com/en
 
 To ensure Always Encrypted keys and protected sensitive data are never revealed in plaintext to the database environment, the Database Engine can't be involved in key provisioning and data encryption, or decryption operations. Therefore, Transact-SQL (T-SQL) doesn't support key provisioning or cryptographic operations. For the same reason, encrypting existing data or re-encrypting it (with a different encryption type or a column encryption key) needs to be performed outside of the database (SQL tools can automate that).
 
+### RBAC - Azure page
 
+https://learn.microsoft.com/en-us/azure/role-based-access-control/role-definitions
+
+Review scope of roles and actions. Understand when things like dataactions [] and actions [] apply and what those differences are. The diagrams are useful as a reference to understand things.
