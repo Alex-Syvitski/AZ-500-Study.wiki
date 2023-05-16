@@ -1796,3 +1796,38 @@ To ensure Always Encrypted keys and protected sensitive data are never revealed 
 https://learn.microsoft.com/en-us/azure/role-based-access-control/role-definitions
 
 Review scope of roles and actions. Understand when things like dataactions [] and actions [] apply and what those differences are. The diagrams are useful as a reference to understand things.
+
+### Service Principal vs Managed Identity
+
+Azure Service Principal and Managed Identity are both identity options in Azure that provide authentication and authorization capabilities. Here's a brief explanation of the differences between them:
+
+1.	Azure Service Principal:
+
+•	Azure Service Principal is an identity created for use by an application or a service.
+
+•	It is typically used when you need to grant permissions to an application to access Azure resources.
+
+•	Service Principals are commonly used in scenarios where you need non-interactive access, such as automation or deployment scripts.
+
+•	Service Principals are created and managed separately from the Azure resources they access.
+
+•	They can be assigned roles and permissions to control access to Azure resources.
+
+•	Service Principals require a client ID and client secret or a certificate for authentication.
+
+2.	Managed Identity:
+
+•	Managed Identity is a feature of Azure Active Directory (Azure AD) that provides automatic management of the identity lifecycle.
+
+•	It eliminates the need to manage credentials manually.
+
+•	When you enable a Managed Identity on an Azure resource (e.g., virtual machine, Azure Function), a service principal is created automatically and associated with that resource.
+
+•	Managed Identities can be used to authenticate and authorize requests to Azure services, eliminating the need for explicit credentials.
+
+•	The lifecycle management, including rotation and renewal of credentials, is handled automatically by Azure AD.
+
+•	Managed Identities can be used in scenarios where an application needs to access Azure services securely without managing secrets.
+
+In summary, Service Principals are typically used for non-interactive access and require explicit management, while Managed Identities are automatically managed by Azure AD and provide a more streamlined approach to authentication and authorization for Azure resources.
+
