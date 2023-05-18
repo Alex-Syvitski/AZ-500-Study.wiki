@@ -1831,3 +1831,49 @@ Azure Service Principal and Managed Identity are both identity options in Azure 
 
 In summary, Service Principals are typically used for non-interactive access and require explicit management, while Managed Identities are automatically managed by Azure AD and provide a more streamlined approach to authentication and authorization for Azure resources.
 
+### Compare OAuth 2.0 vs SAML vs Kerberos
+
+
+OAuth 2.0, SAML, and Kerberos are all authentication and authorization protocols used in different contexts and scenarios. 
+Here's a comparison of these protocols:
+
+OAuth 2.0:
+
+Purpose: OAuth 2.0 is primarily designed for delegated authorization, allowing users to grant access to their resources without sharing their credentials directly.
+
+Use cases: OAuth 2.0 is commonly used in scenarios involving third-party applications and APIs, such as social media login, mobile app authentication, and API access.
+
+Token-based: OAuth 2.0 relies on access tokens, which are issued by an authorization server after the user's approval. These tokens are then used by the client to access protected resources.
+
+Authorization: OAuth 2.0 provides a framework for authorization, but it does not define how user identity is verified or authenticated.
+
+Standards: OAuth 2.0 is an industry-standard protocol and has wide support across various platforms and services.
+
+SAML (Security Assertion Markup Language):
+
+Purpose: SAML is an XML-based standard for exchanging authentication and authorization data between an identity provider (IdP) and a service provider (SP).
+
+Use cases: SAML is commonly used in single sign-on (SSO) scenarios, where a user logs in once and gains access to multiple applications or services without re-authentication.
+
+XML-based: SAML messages are based on XML and typically exchanged over HTTP or HTTPS. They contain assertions that provide information about the user's identity and attributes.
+
+Centralized identity management: SAML relies on a centralized identity provider that authenticates the user and generates SAML assertions, which are then consumed by service providers to grant access.
+
+Standards: SAML is an industry-standard protocol widely adopted in enterprise environments, particularly for federated identity management.
+
+Kerberos:
+
+Purpose: Kerberos is a network authentication protocol designed to provide secure authentication over an insecure network. It verifies the identities of clients and servers communicating over an open network.
+
+Use cases: Kerberos is commonly used in enterprise environments, where it provides single sign-on capabilities and secures network communications.
+
+Ticket-based: Kerberos uses tickets to authenticate users and services. A ticket-granting ticket (TGT) is obtained by the client after authentication, which is then used to obtain service tickets for accessing specific services.
+
+Symmetric key cryptography: Kerberos uses symmetric key cryptography to secure the authentication process. It relies on a trusted third-party Key Distribution Center (KDC) that issues and manages the necessary cryptographic keys.
+
+Standards: Kerberos is an industry-standard protocol and is integrated into various operating systems and network services.
+
+**In summary, OAuth 2.0 is primarily used for delegated authorization in third-party application scenarios, SAML is commonly used for SSO and federated identity management, and Kerberos provides secure network authentication in enterprise environments. The choice of protocol depends on the specific use case and requirements of the system or application being developed.**
+
+
+
