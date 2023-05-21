@@ -1875,5 +1875,11 @@ Standards: Kerberos is an industry-standard protocol and is integrated into vari
 
 **In summary, OAuth 2.0 is primarily used for delegated authorization in third-party application scenarios, SAML is commonly used for SSO and federated identity management, and Kerberos provides secure network authentication in enterprise environments. The choice of protocol depends on the specific use case and requirements of the system or application being developed.**
 
+### Permission Reference
+
+Review the built-in permission for questions in regards to provide permissions based on least privilege. 
+
+https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference
+
 
 
