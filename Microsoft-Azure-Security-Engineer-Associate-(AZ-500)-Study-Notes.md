@@ -87,17 +87,8 @@ The following study notes were developed using Microsoft Exam guide and ChatGPT.
 
 ## Manage authentication by using Azure AD
 ### Configure Microsoft Entra Verified ID
-•	Enable Azure AD MFA: To use Microsoft Authenticator for Azure AD verification, you'll need to enable Azure AD Multi-Factor Authentication (MFA) for your organization. This can be done in the Azure portal under the "Security" section.
 
-•	Install Microsoft Authenticator: Microsoft Authenticator can be downloaded for free from the app store of your mobile device. Once installed, follow the on-screen prompts to set up the app.
-
-•	Register Your Account: After installing Microsoft Authenticator, you'll need to register your account. In the Azure portal, go to the "Users" section and select the user for whom you want to enable MFA. Click on "Manage Multi-Factor Authentication" and then select "Enable" next to the user's name. Follow the on-screen prompts to register the user's account with Microsoft Authenticator.
-
-•	Set Verification Preferences: You can configure the verification preferences for your users in the Azure portal. This includes setting the default method of verification, as well as enabling or disabling specific verification methods such as phone call or text message.
-
-•	Test the Verification Process: Once you've configured Microsoft Authenticator for Azure AD verification, test the verification process to ensure that it's working properly. Try logging in to a test account and verifying your identity using Microsoft Authenticator.
-
-•	Monitor and Manage MFA: Regularly monitor and manage Azure AD MFA to ensure that your organization's resources are properly protected. Use the Azure AD portal to view MFA usage and manage MFA settings for your users.
+TBD
 
 ### Implement multi-factor authentication (MFA)
 •	Enable MFA: To use MFA in Azure AD, you need to first enable it for your organization. You can do this in the Azure portal by going to the "Azure Active Directory" section and selecting "Security."
@@ -250,19 +241,7 @@ The following study notes were developed using Microsoft Exam guide and ChatGPT.
 •	Use Resource Locks: Resource locks can be used to prevent accidental deletion or modification of resources. Resource locks can be applied at the resource group or resource level, and can be configured to be either read-only or delete-protected.
 
 ### Implement and manage Microsoft Entra Permissions Management
-•	Understand Microsoft Intune Permissions: Microsoft Intune is a cloud-based service that allows you to manage mobile devices and applications. To manage Intune, you need to understand the different types of permissions and roles available.
 
-•	Identify the Scope of Permissions: Intune permissions can be assigned at different levels, such as the tenant, the Intune service, or specific components like device management or app management.
-
-•	Assign Built-In Roles: Intune provides a set of built-in roles, such as Global Administrator, Intune Administrator, Help Desk Operator, and Policy Manager, among others. Each role provides a set of permissions that allow users to manage Intune resources.
-
-•	Create Custom Roles: Intune also allows you to create custom roles with specific permissions tailored to your organization's needs. Custom roles can be created using the Azure portal, Intune PowerShell, or the Microsoft Graph API.
-
-•	Assign Roles to Users or Groups: Once roles have been created or identified, they can be assigned to users or groups. This can be done using the Azure portal, Intune PowerShell, or the Microsoft Graph API.
-
-•	Monitor Role Assignments: Regularly monitor role assignments to ensure that users and groups have the appropriate level of access to Intune resources. Use the Intune console to view role assignments and audit logs.
-
-•	Use Resource Scopes: Resource scopes can be used to restrict access to specific resources. Resource scopes can be applied to users or groups, and can be configured to be either read-only or delete-protected.
 
 ### Configure Azure AD Privileged Identity Management (PIM)
 •	Understand the Need for Privileged Identity Management: In many organizations, there are certain privileged accounts that have access to critical resources and data. These accounts are high-value targets for attackers, so it's important to monitor and manage them closely.
@@ -280,19 +259,6 @@ The following study notes were developed using Microsoft Exam guide and ChatGPT.
 •	Conduct Audits: PIM provides reports that allow you to conduct audits of privileged access to resources. These reports can be used to demonstrate compliance with regulations or internal policies.
 
 ### Configure role management and access reviews by using Microsoft Entra Identity Governance
-•	Understand the Need for Identity Governance: In many organizations, there are multiple systems, applications, and data stores that hold sensitive information. To ensure security and compliance, it's important to have a centralized approach to managing access to these resources.
-
-•	Configure Role Management: Microsoft Entra Identity Governance allows you to manage roles across multiple systems and applications. You can create and manage roles centrally and apply them to different resources as needed.
-
-•	Configure Access Reviews: Access reviews are periodic evaluations of user access to resources. They help ensure that users have the right level of access to resources and that access is granted and removed in a timely manner.
-
-•	Use Approval Workflows: Microsoft Entra Identity Governance allows you to configure approval workflows for high-risk actions. For example, if a user requests elevated access to a resource, an approval workflow can be triggered that requires another user to approve the request.
-
-•	Monitor Activity: Microsoft Entra Identity Governance provides detailed activity logs that allow you to monitor access to resources. You can also configure alerts to notify you of unusual activity.
-
-•	Conduct Audits: Microsoft Entra Identity Governance provides reports that allow you to conduct audits of access to resources. These reports can be used to demonstrate compliance with regulations or internal policies.
-
-•	Implement Separation of Duties: Separation of duties is the concept of dividing critical tasks among multiple people to prevent fraud or errors. Microsoft Entra Identity Governance allows you to implement separation of duties by defining policies that ensure users do not have conflicting roles.
 
 ### Implement Conditional Access policies
 •	Understand the Need for Conditional Access: Conditional Access allows you to control access to your organization's resources based on conditions such as the user's location, device, or risk level. This helps ensure that only authorized users with trusted devices are able to access sensitive resources.
