@@ -1847,5 +1847,15 @@ Review the built-in permission for questions in regards to provide permissions b
 
 https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference
 
+### What’s the Difference Between MFA Enabled and Enforced?
 
+Microsoft Azure Active Directory uses various terms to show the status of multi-factor authentication (MFA) for each user. These user states are shown in the Azure portal and all start out as disabled.
+
+**Enabled:** The user has been enrolled in MFA but has not completed the registration process. They will be prompted to complete the registration process the next time they sign in.
+
+**Enforced:** The user has been enrolled and has completed the MFA registration process. Users are automatically switched from enabled to enforced when they register for Azure AD MFA.
+
+**Disabled: ** This is the default state for a new user that has not been enrolled in MFA.
+
+Keep in mind, regarding the enforced MFA user status, some older non-browser apps, like Office 2010 or earlier, modern authentication protocols won’t work. In order to enable MFA for user accounts in these apps, with Azure AD multi-factor authentication still enabled, app passwords can be used instead of the user’s regular username and password.
 
