@@ -1859,3 +1859,18 @@ Microsoft Azure Active Directory uses various terms to show the status of multi-
 
 Keep in mind, regarding the enforced MFA user status, some older non-browser apps, like Office 2010 or earlier, modern authentication protocols won’t work. In order to enable MFA for user accounts in these apps, with Azure AD multi-factor authentication still enabled, app passwords can be used instead of the user’s regular username and password.
 
+### RBAC JSON Security – Understanding Actions / DataActions and NotActions / NotDataActions
+
+Within Azure security, the terms "Actions," "dataActions," "notActions," and "notDataActions" are related to role-based access control (RBAC) and are used to define the permissions and access rights for various Azure resources. Let's break down each term:
+
+1.	Actions[]: This refers to the list of actions or operations that a user or identity is allowed to perform on a specific Azure resource. These actions can include read, write, delete, execute, or other specific operations associated with that resource. For example, if you have an Azure virtual machine, the actions might include starting, stopping, restarting, or resizing the VM.
+
+2.	dataActions[]: This is similar to "Actions[]," but it specifically focuses on data-related operations or actions that a user or identity can perform on a particular Azure resource. Data actions are typically associated with data-centric services like Azure Storage, Azure SQL Database, Azure Cosmos DB, or Azure Data Lake Storage. These actions might include read, write, delete, or modify operations on the data stored within those services.
+
+3.	notActions[]: The "notActions[]" property is used to explicitly deny certain actions or operations on an Azure resource. It allows you to restrict specific actions that might be allowed by default for a particular role. By specifying "notActions[]", you can define a list of actions that should be denied to the user or identity associated with that role.
+
+4.	notDataActions[]: Similar to "notActions[]," "notDataActions[]" is used to explicitly deny specific data-related actions or operations on an Azure resource. It allows you to further restrict the data-related actions that might be allowed by default. By specifying "notDataActions[]", you can define a list of data actions that should be denied to the user or identity associated with that role.
+
+In summary, "Actions[]" and "dataActions[]" define the allowed actions or operations that can be performed, while "notActions[]" and "notDataActions[]" define the denied actions or operations on Azure resources. These properties are used in RBAC to fine-tune access permissions for users, groups, or service principals within Azure.
+
+
